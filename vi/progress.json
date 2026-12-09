@@ -1,0 +1,4134 @@
+{
+  "items": {
+    "vi/README.md": {
+      "approved_at": "2026-12-09T23:07:31+00:00",
+      "book": "root",
+      "source": "README.md",
+      "source_sha256": "12abc17ee34b1f94baf8e9d3ecc20f310c0842ea0af5ea8dcaf2db356a2b44ad",
+      "status": "approved",
+      "translated_at": "2026-12-09T23:07:31+00:00"
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0001.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0001.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0002.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0002.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0003.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0003.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0004.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0004.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0005.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0005.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0006.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0006.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0007.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0007.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0008.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0008.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0009.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0009.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0010.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0010.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0011.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0011.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0014.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0014.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0015.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0015.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0016.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0016.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0017.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0017.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0018.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0018.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0019.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0019.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0020.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0020.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0021.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0021.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0022.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0022.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0023.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0023.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0024.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0024.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0025.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0025.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0026.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0026.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0027.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0027.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0028.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0028.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0029.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0029.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0030.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0030.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0031.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0031.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0032.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0032.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0033.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0033.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0034.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0034.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0035.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0035.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0036.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0036.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0037.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0037.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0038.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0038.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0039.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0039.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0040.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0040.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0041.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0041.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0042.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0042.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0043.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0043.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0045.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0045.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0046.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0046.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0047.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0047.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0048.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0048.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0049.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0049.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0050.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0050.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0051.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0051.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0052.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0052.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0053.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0053.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0054.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0054.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0055.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0055.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0056.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0056.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0057.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0057.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0058.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0058.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0059.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0059.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0060.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0060.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0061.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0061.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0062-f.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0062-f.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0063.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0063.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0064.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0064.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0065.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0065.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0066.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0066.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0067.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0067.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0068.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0068.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0069.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0069.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0070.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0070.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0071.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0071.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0072.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0072.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0073.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0073.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0074.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0074.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0075.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0075.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0076.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0076.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0077.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0077.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0078.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0078.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0079.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0079.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0080.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0080.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0081.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0081.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0082.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0082.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0083.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0083.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0084.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0084.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0085.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0085.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0086.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0086.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0087.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0087.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0088.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0088.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0089.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0089.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0090.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0090.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0091.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0091.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0092.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0092.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0093.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0093.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0094.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0094.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0095.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0095.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0096.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0096.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0097.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0097.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0098.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0098.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0099.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0099.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0100.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0100.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0101.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0101.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0102.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0102.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0103.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0103.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0104.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0104.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0105.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0105.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0106.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0106.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0107.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0107.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0108.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0108.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0109.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0109.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0110.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0110.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0111.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0111.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0112.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0112.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0113.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0113.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0114.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0114.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0115.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0115.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0116.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0116.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0117.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0117.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0118.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0118.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0119.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0119.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0120.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0120.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0121.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0121.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0122.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0122.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0123.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0123.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0124.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0124.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0125.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0125.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0126.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0126.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0127.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0127.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0128.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0128.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0129.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0129.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0130.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0130.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0131.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0131.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0132.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0132.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0133.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0133.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0134.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0134.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0136.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0136.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0137.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0137.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0138.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0138.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0139.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0139.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0140-f.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0140-f.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0141.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0141.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0142.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0142.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0143.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0143.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0144.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0144.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0145.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0145.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0146.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0146.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0147.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0147.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0148.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0148.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0149.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0149.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0150.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0150.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0151.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0151.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0152.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0152.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0153.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0153.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0154.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0154.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0155.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0155.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0156.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0156.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0157.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0157.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0158.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0158.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0159.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0159.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0160.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0160.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0161.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0161.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0162.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0162.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0163.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0163.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0164.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0164.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0165.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0165.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0166.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0166.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0167.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0167.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0168.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0168.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0169.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0169.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0170.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0170.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0171.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0171.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0172.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0172.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0173.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0173.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0174.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0174.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0175.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0175.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0176.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0176.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0177.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0177.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0178.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0178.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0179.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0179.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0180.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0180.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0181.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0181.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0182.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0182.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0183.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0183.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0184.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0184.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0185.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0185.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0186.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0186.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0187.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0187.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0188.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0188.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0189.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0189.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0190.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0190.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0191.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0191.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0192.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0192.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0193.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0193.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0194.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0194.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0195.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0195.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0196.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0196.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0197.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0197.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0198.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0198.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0199.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0199.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0200.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0200.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0201.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0201.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0202.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0202.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0203.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0203.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0204.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0204.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0205.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0205.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0206.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0206.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0207.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0207.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0208.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0208.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0209.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0209.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0210.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0210.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0211.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0211.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0212.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0212.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0213.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0213.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0214.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0214.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0215.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0215.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0216.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0216.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0217.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0217.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0218.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0218.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0219.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0219.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0220.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0220.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0221.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0221.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0222.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0222.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0223.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0223.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0224.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0224.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0225.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0225.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0226.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0226.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0227.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0227.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0228.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0228.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0229.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0229.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0230.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0230.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0231.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0231.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0232.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0232.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0233.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0233.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0234.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0234.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0235.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0235.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0236.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0236.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0237.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0237.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0238.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0238.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0239.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0239.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0240.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0240.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0241.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0241.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0242.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0242.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0243.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0243.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0244.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0244.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0245.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0245.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0246.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0246.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0247.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0247.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0248.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0248.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0249.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0249.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0250.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0250.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0251.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0251.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0252.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0252.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0253.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0253.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0254.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0254.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0255.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0255.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0256.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0256.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0257.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0257.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0258.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0258.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0259.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0259.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0260.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0260.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0261.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0261.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0262.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0262.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0263.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0263.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0264.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0264.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0265.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0265.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0266.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0266.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0267.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0267.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0268.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0268.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0269.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0269.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0270.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0270.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0271.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0271.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0272.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0272.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0273.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0273.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0274.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0274.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0275.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0275.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0276.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0276.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0277.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0277.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0278.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0278.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0279.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0279.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0280.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0280.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0281.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0281.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0282.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0282.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0283.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0283.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0284.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0284.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0285.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0285.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0286.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0286.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0287.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0287.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0288.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0288.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0289.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0289.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0290.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0290.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0291.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0291.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0292.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0292.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0293.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0293.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0294.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0294.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0295.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0295.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0296.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0296.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0297.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0297.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0298.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0298.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0299.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0299.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0300.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0300.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0301.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0301.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0302.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0302.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0303.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0303.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0304.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0304.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0305.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0305.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0306.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0306.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0307.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0307.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0308.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0308.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0309.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0309.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0310.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0310.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0311.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0311.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0312.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0312.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0313.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0313.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0314.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0314.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0315.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0315.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0316.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0316.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0317.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0317.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0318.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0318.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0319.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0319.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0320.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0320.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0321.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0321.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0322.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0322.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0323.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0323.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0324.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0324.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0325.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0325.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0326.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0326.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0327.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0327.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0328.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0328.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0329.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0329.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0330.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0330.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0331.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0331.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0332.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0332.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0333.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0333.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0334.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0334.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0335.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0335.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0336.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0336.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0337.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0337.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0338.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0338.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0339.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0339.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0340.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0340.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0341.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0341.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0342.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0342.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0343.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0343.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0344.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0344.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0345.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0345.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0346.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0346.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0347.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0347.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0348.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0348.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0349.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0349.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0350.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0350.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0351.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0351.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0352.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0352.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0353.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0353.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0354.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0354.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0355.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0355.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0356.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0356.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0357.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0357.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0358.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0358.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0359.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0359.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0360.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0360.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0361.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0361.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0362.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0362.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0363.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0363.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0364.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0364.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0365.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0365.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0366.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0366.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0367.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0367.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0368.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0368.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0369.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0369.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0370.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0370.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0371.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0371.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0372.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0372.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0373.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0373.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0374.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0374.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0375.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0375.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0376.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0376.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0377.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0377.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0378.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0378.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0379.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0379.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0380.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0380.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0381.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0381.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0382.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0382.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0383.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0383.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0384.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0384.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0385.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0385.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0386.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0386.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0387.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0387.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0388.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0388.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0389.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0389.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0390.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0390.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0391.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0391.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0392.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0392.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0393.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0393.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0394.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0394.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0395.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0395.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0396.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0396.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0397.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0397.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0398.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0398.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0399.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0399.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0400.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0400.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0401.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0401.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0402.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0402.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0403.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0403.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0404.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0404.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0405.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0405.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0406.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0406.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0407.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0407.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0408.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0408.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0409.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0409.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0410.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0410.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0411.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0411.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0412.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0412.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0413.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0413.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0414.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0414.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0415.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0415.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0416.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0416.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0417.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0417.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0418.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0418.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0419.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0419.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0420.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0420.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0421.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0421.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0422.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0422.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0423.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0423.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0424.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0424.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0425.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0425.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0426.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0426.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0427.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0427.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0428.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0428.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0429.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0429.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0430.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0430.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0431.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0431.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0432.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0432.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0433.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0433.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0434.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0434.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0435.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0435.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0436.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0436.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0437.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0437.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0438.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0438.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0439.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0439.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0440.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0440.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0441.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0441.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0442.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0442.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0443.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0443.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0444.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0444.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0445.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0445.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0446.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0446.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0447.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0447.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0448.md": {
+      "approved_at": null,
+      "book": "handbook",
+      "source": "程序员的副业赚钱宝典/ch0448.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/README.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/README.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0001.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0001.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0002.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0002.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0003.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0003.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0004.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0004.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0005.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0005.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0006.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0006.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0007.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0007.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0008.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0008.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0009.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0009.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0010.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0010.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0011.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0011.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0012.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0012.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0013.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0013.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0014.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0014.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0015.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0015.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0016.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0016.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0017.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0017.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0018.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0018.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0019.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0019.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0020.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0020.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0021.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0021.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0022.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0022.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0023.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0023.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0024.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0024.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0025.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0025.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0026.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0026.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0027.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0027.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0028.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0028.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0029.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0029.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0030.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0030.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0031.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0031.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0032.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0032.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0033.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0033.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0034.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0034.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0035.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0035.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0036.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0036.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0037.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0037.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0038.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0038.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0039.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0039.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0040.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0040.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0041.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0041.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0042.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0042.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0043.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0043.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0044.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0044.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0045.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0045.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0046.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0046.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0047.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0047.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0048.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0048.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0049.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0049.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0050.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0050.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0051.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0051.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0052.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0052.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0053.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0053.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0054.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0054.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0055.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0055.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0056.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0056.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0057.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0057.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0058.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0058.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0059.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0059.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0060.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0060.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0061.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0061.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0062.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0062.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0063.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0063.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0064.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0064.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0065.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0065.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0066.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0066.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0067.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0067.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0068.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0068.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0069.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0069.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    },
+    "vi/goc-tam-su-founder/ch0070.md": {
+      "approved_at": null,
+      "book": "founder",
+      "source": "创业者早期的烦恼树洞/ch0070.md",
+      "source_sha256": null,
+      "status": "pending",
+      "translated_at": null
+    }
+  },
+  "updated_at": "2026-12-09T23:07:31+00:00",
+  "version": 1
+}
