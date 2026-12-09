@@ -5,9 +5,9 @@
 
 | Bộ tài liệu | Tổng | Đã dịch | Đã duyệt | Chờ đọc | Cần cập nhật | Còn lại |
 |---|---:|---:|---:|---:|---:|---:|
-| [Cẩm nang kiếm tiền phụ cho lập trình viên](cam-nang-kiem-tien-lap-trinh-vien/README.md) | 444 | 0 | 0 | 0 | 0 | 444 |
+| [Cẩm nang kiếm tiền phụ cho lập trình viên](cam-nang-kiem-tien-lap-trinh-vien/README.md) | 444 | 3 | 0 | 3 | 0 | 441 |
 | [Góc tâm sự của Founder giai đoạn đầu](goc-tam-su-founder/README.md) | 71 | 0 | 0 | 0 | 0 | 71 |
-| **Tổng cộng (2 bộ sách)** | **515** | **0** | **0** | **0** | **0** | **515** |
+| **Tổng cộng (2 bộ sách)** | **515** | **3** | **0** | **3** | **0** | **512** |
 
 - **Tỷ giá quy đổi tham khảo cố định:** `1 ¥ ≈ 3.500 VND` | `1 $ ≈ 25.500 VND`
 - **Tài liệu quy chuẩn:** [Quy chuẩn dịch & Nhật ký góp ý](STYLE_GUIDE.md) | [Bảng thuật ngữ & Nền tảng Trung Quốc](GLOSSARY.md)

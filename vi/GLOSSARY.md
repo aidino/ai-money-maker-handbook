@@ -43,6 +43,8 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | 扫街 | đi gõ cửa trực tiếp (khảo sát/chào hàng tận nơi) | Đi thẳng ra khu công nghiệp, chợ, cửa hàng hỏi trực tiếp chủ doanh nghiệp |
 | 屠龙技 | kỹ năng đỉnh cao ("kỹ năng diệt rồng") | Ám chỉ năng lực lập trình mạnh nhưng dễ bị bỏ phí nếu không biết bán |
 | 造轮子 | tự phát minh lại bánh xe | Mải viết lại từ đầu những thứ đã có sẵn thay vì tập trung vào khách hàng |
+| 内卷 | cạnh tranh đua giá khốc liệt / bào mòn lẫn nhau | Tránh dịch Hán-Việt *"nội quyển"* gây khó hiểu |
+| 睡后收入 | thu nhập thụ động ("tiền tự chảy về lúc đang ngủ") | Dòng tiền tiếp tục phát sinh từ tài sản số/sản phẩm đã xây sẵn |
 
 ---
 
@@ -65,9 +67,13 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | 百度 | Baidu | Công cụ tìm kiếm lớn nhất Trung Quốc |
 | 飞书 | Feishu (Lark) | Bộ công cụ làm việc nhóm và tự động hóa của ByteDance (bản nội địa của Lark) |
 | 知识星球 | Zsxq (Knowledge Planet) | Nền tảng tạo cộng đồng chia sẻ kiến thức và thu phí hội viên trả phí |
+| 朋友圈 | WeChat Moments | Bảng tin cá nhân bên trong WeChat, tương tự tường Facebook |
+| V2EX | V2EX | Diễn đàn thảo luận nổi tiếng của cộng đồng kỹ sư và dân công nghệ Trung Quốc |
+| CSDN | CSDN | Cộng đồng blog và chia sẻ tài liệu lập trình lớn nhất Trung Quốc |
 
 ---
 
 ## Nhật ký thuật ngữ bổ sung
 
 - **2026-12-10 (Khởi tạo):** Tổng hợp 47 thuật ngữ và nền tảng có tần suất xuất hiện cao nhất trên toàn bộ 516 file nguồn.
+- **2026-12-10 (Batch 1 — ch0001–ch0003):** Bổ sung `内卷`, `睡后收入`, `朋友圈`, `V2EX`, `CSDN`.
