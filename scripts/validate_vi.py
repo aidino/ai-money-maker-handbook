@@ -8,13 +8,16 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from scripts.catalog import SourceItem, discover_sources, normalize_relpath, target_to_source
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from scripts.catalog import BOOKS, SourceItem, discover_sources, normalize_relpath, target_to_source
 from scripts.progress import load_state
 
 STUB_MARKER = "<!-- AUTO-STUB -->"
 
 _HAN_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]+")
-_ORIGIN_NOTE_RE = re.compile(r"\(gốc:\s*[^)]+\)", re.IGNORECASE)
+_ORIGIN_NOTE_RE = re.compile(r"\([^()]*\bgốc:\s*[^()]+\)", re.IGNORECASE)
 _INLINE_CODE_RE = re.compile(r"`[^`]+`")
 _TABLE_SEP_RE = re.compile(r"^\s*\|?(?:\s*:?-{3,}:?\s*\|)+\s*:?-{3,}:?\s*\|?\s*$", re.MULTILINE)
 _URL_RE = re.compile(r"https?://[^\s)>\]\"']+")
@@ -49,7 +52,13 @@ def _non_ws_len(text: str) -> int:
     return len(re.sub(r"\s+", "", text))
 
 
-def _check_headings(item: SourceItem, dst_text: str, is_stub: bool, errors: list[str]) -> None:
+def _check_headings(
+    item: SourceItem,
+    dst_text: str,
+    is_stub: bool,
+    src_text: str | None,
+    errors: list[str],
+) -> None:
     first_nonempty = next((line.strip() for line in dst_text.splitlines() if line.strip()), "")
     filename = Path(item.target_relpath).name
 
@@ -65,7 +74,8 @@ def _check_headings(item: SourceItem, dst_text: str, is_stub: bool, errors: list
             errors.append(
                 f"Invalid founder H1 (expected '# Bài XX: ...'): {first_nonempty!r}"
             )
-        if not is_stub:
+        is_qa_source = src_text is None or ("网友投稿：" in src_text or "回复：" in src_text)
+        if not is_stub and is_qa_source:
             if not re.search(r"^## Câu hỏi\s*$", dst_text, re.MULTILINE):
                 errors.append("Missing required section heading: '## Câu hỏi'")
             if not re.search(r"^## Trả lời\s*$", dst_text, re.MULTILINE):
@@ -125,9 +135,12 @@ def validate_file(repo_root: Path, target_path: Path) -> ValidationResult:
 
     item = target_to_source(root, target_file)
     is_stub = STUB_MARKER in dst_text
-
+    src_text: str | None = None
     if item is not None:
-        _check_headings(item, dst_text, is_stub, result.errors)
+        src_file = root / item.source_relpath
+        if src_file.is_file():
+            src_text = src_file.read_text(encoding="utf-8")
+        _check_headings(item, dst_text, is_stub, src_text, result.errors)
     else:
         first_nonempty = next((line.strip() for line in dst_text.splitlines() if line.strip()), "")
         if not re.match(r"^#\s+.+", first_nonempty):
@@ -139,12 +152,10 @@ def validate_file(repo_root: Path, target_path: Path) -> ValidationResult:
     if item is None or is_stub:
         return result
 
-    src_file = root / item.source_relpath
-    if not src_file.is_file():
+    if src_text is None:
         result.errors.append(f"Source file missing: {item.source_relpath}")
         return result
 
-    src_text = src_file.read_text(encoding="utf-8")
     dst_for_parity = _AUTO_PROGRESS_BLOCK_RE.sub("", dst_text) if item.book == "root" else dst_text
 
     src_tables = len(_TABLE_SEP_RE.findall(src_text))
@@ -192,10 +203,20 @@ def validate_all(repo_root: Path) -> list[ValidationResult]:
     root = repo_root.resolve()
     _ = load_state(root)  # ensures state module contract compatibility
     results: list[ValidationResult] = []
+    seen: set[str] = set()
     for item in discover_sources(root):
         dst_file = root / item.target_relpath
         if dst_file.is_file():
             results.append(validate_file(root, dst_file))
+            seen.add(item.target_relpath)
+    extra_targets = ["README_vi.md", *(book.toc_relpath for book in BOOKS)]
+    for rel in extra_targets:
+        if rel in seen:
+            continue
+        extra_file = root / rel
+        if extra_file.is_file():
+            results.append(validate_file(root, extra_file))
+            seen.add(rel)
     return results
 
 

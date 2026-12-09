@@ -53,6 +53,18 @@ class TestCatalog(unittest.TestCase):
         found_abs = target_to_source(repo_root, repo_root / "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0001.md")
         self.assertEqual(found_abs, found)
 
+    def test_suffixed_chapters_sort_in_numeric_order(self):
+        repo_root = Path(__file__).resolve().parents[1]
+        hb_names = [
+            Path(i.source_relpath).name
+            for i in discover_sources(repo_root)
+            if i.book == "handbook"
+        ]
+        self.assertLess(hb_names.index("ch0061.md"), hb_names.index("ch0062-f.md"))
+        self.assertLess(hb_names.index("ch0062-f.md"), hb_names.index("ch0063.md"))
+        self.assertLess(hb_names.index("ch0139.md"), hb_names.index("ch0140-f.md"))
+        self.assertLess(hb_names.index("ch0140-f.md"), hb_names.index("ch0141.md"))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -116,6 +116,52 @@ class TestProgress(unittest.TestCase):
                 ],
             )
 
+    def test_read_only_and_blocked_commands_do_not_mutate_progress_json(self):
+        from scripts.build_toc import build_all_tocs
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            _make_mini_repo(root)
+            t1 = "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0001.md"
+            (root / t1).parent.mkdir(parents=True, exist_ok=True)
+            (root / t1).write_text("# Chương 0001: Mở đầu\n\nNội dung chi tiết.\n", encoding="utf-8")
+            mark_translated(root, [t1], auto_approve=False)
+            build_all_tocs(root)
+
+            state_path = root / "vi/progress.json"
+            state_data = state_path.read_text(encoding="utf-8")
+            # Force a distinct old timestamp so any spurious write is caught deterministically
+            import json
+            parsed = json.loads(state_data)
+            parsed["updated_at"] = "2000-01-01T00:00:00+00:00"
+            sentinel = json.dumps(parsed, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+            state_path.write_text(sentinel, encoding="utf-8")
+
+            scan_state(root)
+            self.assertEqual(state_path.read_text(encoding="utf-8"), sentinel)
+            get_next_batch(root, count=3, book="reading")
+            self.assertEqual(state_path.read_text(encoding="utf-8"), sentinel)
+            build_all_tocs(root)
+            self.assertEqual(state_path.read_text(encoding="utf-8"), sentinel)
+
+    def test_direct_script_invocation_works_for_all_clis(self):
+        repo_root = Path(__file__).resolve().parents[1]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            _make_mini_repo(root)
+            for script_name, extra_args in (
+                ("progress.py", ["--status"]),
+                ("build_toc.py", []),
+                ("validate_vi.py", ["--all"]),
+            ):
+                proc = subprocess.run(
+                    [sys.executable, str(repo_root / "scripts" / script_name), "--repo-root", str(root), *extra_args],
+                    cwd=tmp,
+                    capture_output=True,
+                    text=True,
+                )
+                self.assertEqual(proc.returncode, 0, f"{script_name} failed: {proc.stderr}\n{proc.stdout}")
+
 
 if __name__ == "__main__":
     unittest.main()

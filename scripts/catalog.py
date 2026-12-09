@@ -7,7 +7,7 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 
-_CHAPTER_RE = re.compile(r"^ch(\d+)\.md$", re.IGNORECASE)
+_CHAPTER_RE = re.compile(r"^ch(\d+)(?:-[a-z0-9_-]+)?\.md$", re.IGNORECASE)
 
 
 @dataclass(frozen=True)

@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scripts.validate_vi import validate_file
+from scripts.validate_vi import validate_all, validate_file
 
 
 class TestValidateVi(unittest.TestCase):
@@ -68,6 +68,55 @@ class TestValidateVi(unittest.TestCase):
             p.write_text(good_dst, encoding="utf-8")
             res_good = validate_file(root, p)
             self.assertTrue(res_good.ok, res_good.errors)
+
+    def test_founder_non_qa_article_passes_without_qa_headings(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            src = "## 内容\n\n### 创业公司里的那些事儿\n\n这是一篇关于早期创业经验的分享文章。\n\n## 阅后请思考\n\n请结合自身经历反思。\n"
+            dst = (
+                "# Bài 38: Những chuyện thường gặp ở công ty khởi nghiệp\n\n"
+                "## Nội dung\n\n### Những chuyện thực tế ở startup\n\n"
+                "Đây là bài chia sẻ kinh nghiệm thực tế trong giai đoạn khởi nghiệp ban đầu.\n\n"
+                "## Câu hỏi suy ngẫm sau khi đọc\n\nHãy đối chiếu với trải nghiệm của chính bạn.\n"
+            )
+            p = self._setup_pair(root, "创业者早期的烦恼树洞", "vi/goc-tam-su-founder", "ch0038.md", src, dst)
+            res = validate_file(root, p)
+            self.assertTrue(res.ok, res.errors)
+
+    def test_glossary_prefixed_origin_note_passes_while_leaked_han_fails(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            src = "# 第400章：合规风险\n\n严禁触碰二清红线，必须走持牌支付。\n"
+            good_dst = (
+                "# Chương 0400: Rủi ro tuân thủ\n\n"
+                'Tuyệt đối không chạm vào lằn ranh đỏ giữ hộ dòng tiền ("nhị thanh", gốc: 二清), '
+                "bắt buộc đi qua cổng thanh toán có giấy phép.\n"
+            )
+            p = self._setup_pair(root, "程序员的副业赚钱宝典", "vi/cam-nang-kiem-tien-lap-trinh-vien", "ch0400.md", src, good_dst)
+            res_good = validate_file(root, p)
+            self.assertTrue(res_good.ok, res_good.errors)
+
+            bad_dst = good_dst + "\nDòng này vô tình để sót 微信 ngoài ngoặc.\n"
+            p.write_text(bad_dst, encoding="utf-8")
+            res_bad = validate_file(root, p)
+            self.assertFalse(res_bad.ok)
+            self.assertTrue(any("微信" in e for e in res_bad.errors))
+
+    def test_validate_all_checks_handbook_toc_and_root_readme_vi(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "README.md").write_text("# Root\n", encoding="utf-8")
+            (root / "程序员的副业赚钱宝典").mkdir()
+            (root / "README_vi.md").write_text("# Tiếng Việt\n\nSót chữ 微信 ở đây.\n", encoding="utf-8")
+            toc = root / "vi/cam-nang-kiem-tien-lap-trinh-vien/README.md"
+            toc.parent.mkdir(parents=True, exist_ok=True)
+            toc.write_text("# Mục lục\n\n- [Gãy](ch9999.md)\n", encoding="utf-8")
+
+            results = {r.target_relpath: r for r in validate_all(root)}
+            self.assertIn("README_vi.md", results)
+            self.assertFalse(results["README_vi.md"].ok)
+            self.assertIn("vi/cam-nang-kiem-tien-lap-trinh-vien/README.md", results)
+            self.assertFalse(results["vi/cam-nang-kiem-tien-lap-trinh-vien/README.md"].ok)
 
 
 if __name__ == "__main__":

@@ -4,7 +4,11 @@ from __future__ import annotations
 
 import argparse
 import re
+import sys
 from pathlib import Path
+
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from scripts.catalog import BOOKS, BookSpec, SourceItem, discover_sources
 from scripts.progress import load_state, scan_state
@@ -94,13 +98,14 @@ def _write_handbook_toc(
     toc_path = root / book.toc_relpath
     toc_path.parent.mkdir(parents=True, exist_ok=True)
     chapter_list = _render_chapter_list(root, book_items, items_state)
+    back_line = "- Quay về: [Mục lục tổng](../README.md)\n" if (root / "vi/README.md").is_file() else ""
     content = (
         f"# {book.title_vi}\n\n"
         f"- **Tổng số chương nguồn:** {counts['total']}\n"
         f"- **Đã dịch:** {counts['translated']} / {counts['total']} "
         f"(✅ Đã duyệt: {counts['approved']} | 🔍 Chờ đọc & góp ý: {counts['awaiting_review']} | "
         f"⚠️ Cần cập nhật: {counts['outdated']} | Còn lại: {counts['pending']})\n"
-        f"- Quay về: [Mục lục tổng](../README.md)\n\n"
+        f"{back_line}\n"
         f"## Mục lục các chương đã dịch\n\n"
         f"{TOC_START}\n{chapter_list}\n{TOC_END}\n"
     )
@@ -131,11 +136,11 @@ def _write_founder_toc(
         existing = toc_path.read_text(encoding="utf-8")
         updated = _replace_marker_block(existing, TOC_START, TOC_END, toc_body)
     else:
+        back_ref = " Quay về [Mục lục tổng](../README.md)." if (root / "vi/README.md").is_file() else ""
         updated = (
             f"# {book.title_vi}\n\n"
             f"{STUB_MARKER}\n\n"
-            f"> Bộ tài nguyên khởi nghiệp và 70 bài hỏi-đáp sẽ được dịch lần lượt theo thứ tự đọc. "
-            f"Quay về [Mục lục tổng](../README.md).\n\n"
+            f"> Bộ tài nguyên khởi nghiệp và 70 bài hỏi-đáp sẽ được dịch lần lượt theo thứ tự đọc.{back_ref}\n\n"
             f"{TOC_START}\n{toc_body}\n{TOC_END}\n"
         )
     toc_path.write_text(updated, encoding="utf-8")

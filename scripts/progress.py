@@ -8,6 +8,9 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
 from scripts.catalog import BOOKS, SourceItem, compute_sha256, discover_sources, normalize_relpath
 
 STATE_RELPATH = "vi/progress.json"
@@ -87,8 +90,10 @@ def scan_state(repo_root: Path) -> dict:
 
         new_items[item.target_relpath] = entry
 
-    state["items"] = new_items
-    save_state(root, state)
+    state_path = root / STATE_RELPATH
+    if not state_path.is_file() or state.get("version") != 1 or new_items != old_items:
+        state["items"] = new_items
+        save_state(root, state)
 
     counts = {status: 0 for status in VALID_STATUSES}
     for entry in new_items.values():
