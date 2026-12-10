@@ -48,6 +48,10 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | 裂变 | tăng trưởng lan truyền (viral giới thiệu bạn bè) | Cơ chế mời bạn/chia sẻ nhận quyền lợi; tránh dịch cứng là *"phân hạch"* |
 | 种草 | gieo nhu cầu / giới thiệu khéo qua nội dung thực chất | Làm người xem tự muốn dùng/mua qua review và hướng dẫn hữu ích |
 | 干货 | nội dung thực chất, nhiều giá trị thực chiến | Tránh dịch cứng là *"hàng khô"* |
+| 内推 | giới thiệu ứng viên nội bộ (referral) | Giới thiệu người vào công ty hoặc qua mạng lưới headhunter để nhận thưởng |
+| 带货 / 橱窗带货 | bán hàng gắn link / gắn giỏ hàng Affiliate | Chốt đơn hưởng hoa hồng trực tiếp qua nội dung video/bài viết |
+| 金三银四 | mùa cao điểm nhảy việc (tháng 3–4 tại TQ) | Tại Việt Nam tương ứng giai đoạn **tháng 2–4 sau Tết Nguyên Đán** |
+| 割韭菜 | lùa gà / bán khóa học giá cắt cổ kém chất lượng | Dùng từ Việt tự nhiên, không dịch cứng *"cắt hẹ"* |
 
 ---
 
@@ -76,6 +80,9 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | 拼多多 | Pinduoduo | Sàn thương mại điện tử nổi tiếng Trung Quốc với cơ chế rủ bạn mua chung và lan truyền |
 | 贴吧 | Baidu Tieba | Diễn đàn cộng đồng theo từng chủ đề của Baidu |
 | 网信办 | Cục Quản lý Không gian mạng Trung Quốc (CAC) | Cơ quan quản lý nội dung Internet, dữ liệu xuyên biên giới và AI nội địa Trung Quốc |
+| 码市 | Coding Mart (Mã Thị) | Nền tảng kết nối dự án gia công phần mềm (outsourcing) tại Trung Quốc |
+| 豆瓣小组 | Douban Groups | Các hội nhóm thảo luận theo chủ đề (việc làm, đời sống, sách phim) trên Douban |
+| 面包多 | Mianbaoduo | Nền tảng bán sản phẩm số/tài liệu thu tiền tự động tại Trung Quốc (tương tự Gumroad) |
 
 ---
 
@@ -92,6 +99,9 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | **Kênh nội dung & cộng đồng kéo traffic** (Zhihu / Xiaohongshu / Douyin / Bilibili / V2EX / Juejin / CSDN / Baidu Tieba) | **TikTok VN**, **Facebook Reels & Facebook Group ngành** (Shopee/TikTok Shop/Kế toán/BĐS/HR), **YouTube VN**, **Threads**, cộng đồng tech **Viblo / J2Team / Spiderum / Tinh Tế** | **Reddit**, **X (Twitter)**, **LinkedIn**, **YouTube**, **Product Hunt**, **Hacker News**, **Indie Hackers**, **Google SEO** | Đừng chỉ đăng trong group dev (nhóm hay tự làm & thích đồ miễn phí) — hãy vào group của người đang kinh doanh và có dòng tiền |
 | **Cloud / VPS giá rẻ** (Tencent Cloud Lighthouse) | **Vietnix**, **AZDIGI**, **TinoHost**, **Viettel IDC** (nếu cần IP/latency VN); **Vultr / DigitalOcean / Lightsail Singapore** | **Hetzner**, **Cloudflare Workers/Pages**, **Vercel**, **Railway**, **Fly.io**, **Supabase** | Với MVP 0–1, combo Cloudflare Pages/Workers + Supabase hoặc 1 VPS Singapore $5–$6/tháng (~130–155 nghìn VND) dư sức chạy hàng nghìn user |
 | **Pháp lý dữ liệu & thuế** (网信办 CAC / ICP / 二清) | **Luật Bảo vệ dữ liệu cá nhân (Luật 91/2025/QH15)** & **Nghị định 356/2025/NĐ-CP** (hiệu lực 01/01/2026); kê khai thuế TNCN/Hộ kinh doanh cho thu nhập số xuyên biên giới | **GDPR** (EU), **CCPA** (Mỹ), **ToS nền tảng**, thuế bán hàng do MoR (Polar/Paddle) thu & nộp hộ | Dữ liệu hiển thị công khai trên mạng xã hội dính thông tin định danh cá nhân (email, SĐT, tên, định danh) vẫn chịu sự điều chỉnh của Luật Bảo vệ dữ liệu cá nhân tại VN — tuyệt đối không cào và bán dữ liệu cá nhân |
+| **Affiliate công nghệ / VPS & Hợp đồng điện tử** | **Vietnix** (~17% trọn đời cả gia hạn), **123HOST** (10–25%), **Nhân Hòa / iNET** (15–25%); hợp đồng số **FPT.eContract / Viettel vContract / MISA WeSign** | **Vultr / DigitalOcean / Cloudflare** Affiliate; **DocuSign / PandaDoc** | Nhiều nhà cung cấp hạ tầng VN khấu trừ **10% thuế TNCN tại nguồn** cho khoản chi từ 2 triệu VND/lần (cần CCCD & MST cá nhân) |
+| **Tạo & chấm CV chuẩn ATS** (`Jobleap.cn`) | **Cake (Cake.me)** (AI Resume Checker hợp thị trường VN), **FlowCV**, **Reactive Resume** (open-source), **TopCV / ITviec / LinkedIn VN** | **Teal (TealHQ)** (so khớp JD & chấm điểm ATS theo chuẩn STAR mạnh nhất cho job Global/Remote) | Tránh CV 2 cột nhiều đồ họa/thanh % kỹ năng vì hệ thống ATS đọc lỗi |
+| **Thuê GPU đám mây & Affiliate giỏ hàng AI** (云显卡 / 橱窗) | **TikTok Shop Affiliate** (yêu cầu 18+, CCCD + MST, chuẩn 1.000 followers), **Shopee Affiliate**; bán gói ảnh qua **payOS/SePay** hoặc **Telegram VIP Bot** | **Vast.ai** (rẻ nhất, P2P), **RunPod** (ổn định, 1-click **ComfyUI + Flux**); bán subscription qua **Patreon / Whop / Ko-fi** | TikTok dùng chuẩn **C2PA** tự gắn nhãn *"AI-generated"*; không dùng ảnh AI làm sai lệch sản phẩm thực tế khi làm Affiliate |
 
 ---
 
@@ -101,3 +111,4 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 - **2026-12-10 (Batch 1 — ch0001–ch0003):** Bổ sung `内卷`, `睡后收入`, `朋友圈`, `V2EX`, `CSDN`.
 - **2026-12-10 (Batch 2 — ch0004–ch0006):** Bổ sung `裂变`, `种草`, `干货`, `拼多多`, `贴吧`, `网信办`.
 - **2026-12-10 (Cập nhật hệ sinh thái VN):** Bổ sung Mục 3 — Bảng đối chiếu hệ sinh thái Trung Quốc sang công cụ VN & Global đã kiểm chứng 2026 (`payOS`, `SePay`, `Casso`, `Polar.sh`, `Paddle`, `Payoneer`, `Payhip`, `Whop`, `Gumroad`, `Lark Base`, `NocoDB`, `Zalo OA/Mini App`, Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15).
+- **2026-12-10 (Batch 3 — ch0007–ch0009):** Bổ sung `内推`, `带货/橱窗带货`, `金三银四`, `割韭菜`, `码市`, `豆瓣小组`, `面包多` và đối chiếu công cụ VN/Global (`Vietnix/123HOST/Nhân Hòa Affiliate`, `FPT.eContract/Viettel vContract`, `Teal`, `FlowCV`, `Reactive Resume`, `Cake.me`, `Vast.ai`, `RunPod`, `ComfyUI + Flux`, `TikTok Shop / Shopee Affiliate`, chuẩn gắn nhãn AI `C2PA`).
