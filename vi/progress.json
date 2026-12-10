@@ -9,52 +9,52 @@
       "translated_at": "2026-12-09T23:07:31+00:00"
     },
     "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0001.md": {
-      "approved_at": null,
+      "approved_at": "2026-12-10T07:01:27+00:00",
       "book": "handbook",
       "source": "程序员的副业赚钱宝典/ch0001.md",
       "source_sha256": "8daad4e64cc6bf6e5d88d2c99a4277d158eae926c035e0a36dcd14baf1876a1f",
-      "status": "awaiting_review",
+      "status": "approved",
       "translated_at": "2026-12-09T23:09:01+00:00"
     },
     "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0002.md": {
-      "approved_at": null,
+      "approved_at": "2026-12-10T07:01:27+00:00",
       "book": "handbook",
       "source": "程序员的副业赚钱宝典/ch0002.md",
       "source_sha256": "2bf844211dd6771f779b9c04747e3c7df4ed632a43b51b585c2e3ff0a67bce8b",
-      "status": "awaiting_review",
+      "status": "approved",
       "translated_at": "2026-12-09T23:09:01+00:00"
     },
     "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0003.md": {
-      "approved_at": null,
+      "approved_at": "2026-12-10T07:01:27+00:00",
       "book": "handbook",
       "source": "程序员的副业赚钱宝典/ch0003.md",
       "source_sha256": "ae03b9930015d14c837631db7ac6a20ee7bf9f52f617d4c5eefbc70066f47be3",
-      "status": "awaiting_review",
+      "status": "approved",
       "translated_at": "2026-12-09T23:09:01+00:00"
     },
     "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0004.md": {
       "approved_at": null,
       "book": "handbook",
       "source": "程序员的副业赚钱宝典/ch0004.md",
-      "source_sha256": null,
-      "status": "pending",
-      "translated_at": null
+      "source_sha256": "23be6c6cd3624973046d76d94eab44f6d9d9912352667e72d0fafce7b9faaf0c",
+      "status": "awaiting_review",
+      "translated_at": "2026-12-10T07:02:53+00:00"
     },
     "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0005.md": {
       "approved_at": null,
       "book": "handbook",
       "source": "程序员的副业赚钱宝典/ch0005.md",
-      "source_sha256": null,
-      "status": "pending",
-      "translated_at": null
+      "source_sha256": "1ec5168f986b7bb8678aa4ad016a8c4f68d489c311a157ead3b9f035280532dc",
+      "status": "awaiting_review",
+      "translated_at": "2026-12-10T07:02:53+00:00"
     },
     "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0006.md": {
       "approved_at": null,
       "book": "handbook",
       "source": "程序员的副业赚钱宝典/ch0006.md",
-      "source_sha256": null,
-      "status": "pending",
-      "translated_at": null
+      "source_sha256": "cd869cc536b0df056433af8eee3e30d4dc490f30c4b27ca74f81f8059ac6ac55",
+      "status": "awaiting_review",
+      "translated_at": "2026-12-10T07:02:53+00:00"
     },
     "vi/cam-nang-kiem-tien-lap-trinh-vien/ch0007.md": {
       "approved_at": null,
@@ -4129,6 +4129,6 @@
       "translated_at": null
     }
   },
-  "updated_at": "2026-12-09T23:09:02+00:00",
+  "updated_at": "2026-12-10T07:02:53+00:00",
   "version": 1
 }

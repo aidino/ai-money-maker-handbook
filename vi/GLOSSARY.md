@@ -45,6 +45,9 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | 造轮子 | tự phát minh lại bánh xe | Mải viết lại từ đầu những thứ đã có sẵn thay vì tập trung vào khách hàng |
 | 内卷 | cạnh tranh đua giá khốc liệt / bào mòn lẫn nhau | Tránh dịch Hán-Việt *"nội quyển"* gây khó hiểu |
 | 睡后收入 | thu nhập thụ động ("tiền tự chảy về lúc đang ngủ") | Dòng tiền tiếp tục phát sinh từ tài sản số/sản phẩm đã xây sẵn |
+| 裂变 | tăng trưởng lan truyền (viral giới thiệu bạn bè) | Cơ chế mời bạn/chia sẻ nhận quyền lợi; tránh dịch cứng là *"phân hạch"* |
+| 种草 | gieo nhu cầu / giới thiệu khéo qua nội dung thực chất | Làm người xem tự muốn dùng/mua qua review và hướng dẫn hữu ích |
+| 干货 | nội dung thực chất, nhiều giá trị thực chiến | Tránh dịch cứng là *"hàng khô"* |
 
 ---
 
@@ -70,6 +73,9 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | 朋友圈 | WeChat Moments | Bảng tin cá nhân bên trong WeChat, tương tự tường Facebook |
 | V2EX | V2EX | Diễn đàn thảo luận nổi tiếng của cộng đồng kỹ sư và dân công nghệ Trung Quốc |
 | CSDN | CSDN | Cộng đồng blog và chia sẻ tài liệu lập trình lớn nhất Trung Quốc |
+| 拼多多 | Pinduoduo | Sàn thương mại điện tử nổi tiếng Trung Quốc với cơ chế rủ bạn mua chung và lan truyền |
+| 贴吧 | Baidu Tieba | Diễn đàn cộng đồng theo từng chủ đề của Baidu |
+| 网信办 | Cục Quản lý Không gian mạng Trung Quốc (CAC) | Cơ quan quản lý nội dung Internet, dữ liệu xuyên biên giới và AI nội địa Trung Quốc |
 
 ---
 
@@ -77,3 +83,4 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 
 - **2026-12-10 (Khởi tạo):** Tổng hợp 47 thuật ngữ và nền tảng có tần suất xuất hiện cao nhất trên toàn bộ 516 file nguồn.
 - **2026-12-10 (Batch 1 — ch0001–ch0003):** Bổ sung `内卷`, `睡后收入`, `朋友圈`, `V2EX`, `CSDN`.
+- **2026-12-10 (Batch 2 — ch0004–ch0006):** Bổ sung `裂变`, `种草`, `干货`, `拼多多`, `贴吧`, `网信办`.
