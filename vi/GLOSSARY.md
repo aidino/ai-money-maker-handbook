@@ -52,6 +52,10 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | 带货 / 橱窗带货 | bán hàng gắn link / gắn giỏ hàng Affiliate | Chốt đơn hưởng hoa hồng trực tiếp qua nội dung video/bài viết |
 | 金三银四 | mùa cao điểm nhảy việc (tháng 3–4 tại TQ) | Tại Việt Nam tương ứng giai đoạn **tháng 2–4 sau Tết Nguyên Đán** |
 | 割韭菜 | lùa gà / bán khóa học giá cắt cổ kém chất lượng | Dùng từ Việt tự nhiên, không dịch cứng *"cắt hẹ"* |
+| 白嫖党 | nhóm chỉ thích dùng chùa / săn đồ miễn phí | Nhóm người dùng không bao giờ chịu trả tiền |
+| 私董会 | hội đồng cố vấn riêng / nhóm mastermind kín | Nhóm kín gồm chủ doanh nghiệp/lãnh đạo cấp cao cùng mổ xẻ bài toán thực tế |
+| 互推 | quảng bá chéo / trao đổi traffic | Hai bên có cùng tệp khách nhưng không cạnh tranh trực tiếp giới thiệu chéo cho nhau |
+| 押金打卡 | mô hình đặt cọc cam kết điểm danh | Thu tiền cọc và hoàn lại khi học viên hoàn thành đủ chuỗi bài tập để tăng tỷ lệ học hết khóa |
 
 ---
 
@@ -83,6 +87,9 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | 码市 | Coding Mart (Mã Thị) | Nền tảng kết nối dự án gia công phần mềm (outsourcing) tại Trung Quốc |
 | 豆瓣小组 | Douban Groups | Các hội nhóm thảo luận theo chủ đề (việc làm, đời sống, sách phim) trên Douban |
 | 面包多 | Mianbaoduo | Nền tảng bán sản phẩm số/tài liệu thu tiền tự động tại Trung Quốc (tương tự Gumroad) |
+| 小鹅通 | Xiaoetong | Nền tảng bán khóa học, livestream và quản lý cộng đồng có tính năng chia hoa hồng phân phối tại Trung Quốc |
+| 博客园 | Cnblogs | Cộng đồng viết blog kỹ thuật lâu đời của lập trình viên Trung Quốc |
+| 5118 / 百度指数 | 5118 / Baidu Index | Bộ công cụ phân tích từ khóa SEO và xu hướng tìm kiếm tại thị trường Trung Quốc |
 
 ---
 
@@ -102,6 +109,8 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | **Affiliate công nghệ / VPS & Hợp đồng điện tử** | **Vietnix** (~17% trọn đời cả gia hạn), **123HOST** (10–25%), **Nhân Hòa / iNET** (15–25%); hợp đồng số **FPT.eContract / Viettel vContract / MISA WeSign** | **Vultr / DigitalOcean / Cloudflare** Affiliate; **DocuSign / PandaDoc** | Nhiều nhà cung cấp hạ tầng VN khấu trừ **10% thuế TNCN tại nguồn** cho khoản chi từ 2 triệu VND/lần (cần CCCD & MST cá nhân) |
 | **Tạo & chấm CV chuẩn ATS** (`Jobleap.cn`) | **Cake (Cake.me)** (AI Resume Checker hợp thị trường VN), **FlowCV**, **Reactive Resume** (open-source), **TopCV / ITviec / LinkedIn VN** | **Teal (TealHQ)** (so khớp JD & chấm điểm ATS theo chuẩn STAR mạnh nhất cho job Global/Remote) | Tránh CV 2 cột nhiều đồ họa/thanh % kỹ năng vì hệ thống ATS đọc lỗi |
 | **Thuê GPU đám mây & Affiliate giỏ hàng AI** (云显卡 / 橱窗) | **TikTok Shop Affiliate** (yêu cầu 18+, CCCD + MST, chuẩn 1.000 followers), **Shopee Affiliate**; bán gói ảnh qua **payOS/SePay** hoặc **Telegram VIP Bot** | **Vast.ai** (rẻ nhất, P2P), **RunPod** (ổn định, 1-click **ComfyUI + Flux**); bán subscription qua **Patreon / Whop / Ko-fi** | TikTok dùng chuẩn **C2PA** tự gắn nhãn *"AI-generated"*; không dùng ảnh AI làm sai lệch sản phẩm thực tế khi làm Affiliate |
+| **LMS bán khóa học & Cộng đồng trả phí** (小鹅通 / 知识星球) | **Hoola** (`hoola.vn`, tích hợp sẵn QR/VNPay/MoMo + DRM chống tải video) hoặc **WordPress + Tutor LMS + Bunny.net Stream + Discord/Telegram VIP Bot + payOS/SePay** | **Whop** (cộng đồng Discord/Telegram + code + affiliate), **Skool** ($99/tháng, gamification mạnh), **Circle.so** | Với khóa học lập trình tại VN, ưu tiên giải pháp có bảo mật video (Hoola hoặc Bunny.net token) và tích hợp VietQR tự kích hoạt |
+| **Nghiên cứu từ khóa SEO & Workshop Offline** (5118 / 百度指数 / 线下营) | **Google Keyword Planner / Search Console / Trends**; thuê phòng **Dreamplex / Toong / The Hive / UPGen**; bảo hiểm tai nạn ngắn ngày **Bảo Việt / PVI / Bảo Minh** | **Ahrefs Free Keyword Generator**, **Google Trends**, **Zoom Webinar / YouTube Live** | Chi phí doanh nghiệp cử nhân sự đi học bootcamp có hóa đơn/hợp đồng đầy đủ được tính chi phí được trừ thuế TNDN |
 
 ---
 
@@ -112,3 +121,4 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 - **2026-12-10 (Batch 2 — ch0004–ch0006):** Bổ sung `裂变`, `种草`, `干货`, `拼多多`, `贴吧`, `网信办`.
 - **2026-12-10 (Cập nhật hệ sinh thái VN):** Bổ sung Mục 3 — Bảng đối chiếu hệ sinh thái Trung Quốc sang công cụ VN & Global đã kiểm chứng 2026 (`payOS`, `SePay`, `Casso`, `Polar.sh`, `Paddle`, `Payoneer`, `Payhip`, `Whop`, `Gumroad`, `Lark Base`, `NocoDB`, `Zalo OA/Mini App`, Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15).
 - **2026-12-10 (Batch 3 — ch0007–ch0009):** Bổ sung `内推`, `带货/橱窗带货`, `金三银四`, `割韭菜`, `码市`, `豆瓣小组`, `面包多` và đối chiếu công cụ VN/Global (`Vietnix/123HOST/Nhân Hòa Affiliate`, `FPT.eContract/Viettel vContract`, `Teal`, `FlowCV`, `Reactive Resume`, `Cake.me`, `Vast.ai`, `RunPod`, `ComfyUI + Flux`, `TikTok Shop / Shopee Affiliate`, chuẩn gắn nhãn AI `C2PA`).
+- **2026-12-10 (Batch 4 — ch0010, ch0011, ch0014):** Bổ sung `白嫖党`, `私董会`, `互推`, `押金打卡`, `小鹅通`, `博客园`, `5118/百度指数` và đối chiếu nền tảng LMS/cộng đồng/offline VN (`Hoola`, `WordPress + Tutor LMS + Bunny.net Stream`, `Skool`, `Circle.so`, `Dreamplex/Toong`, bảo hiểm sự kiện ngắn ngày `Bảo Việt/PVI`).
