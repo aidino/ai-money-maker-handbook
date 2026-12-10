@@ -118,6 +118,34 @@ class TestValidateVi(unittest.TestCase):
             self.assertIn("vi/cam-nang-kiem-tien-lap-trinh-vien/README.md", results)
             self.assertFalse(results["vi/cam-nang-kiem-tien-lap-trinh-vien/README.md"].ok)
 
+    def test_vn_adaptation_block_excluded_from_source_parity_but_checked_for_han_and_links(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            src = "# 第1章：测试\n\n这是一段正文，没有任何表格，只有纯文字说明。\n"
+            good_dst = (
+                "# Chương 0001: Thử nghiệm\n\n"
+                "Đây là đoạn văn chính hoàn toàn bằng chữ, không có bảng biểu nào cả.\n\n"
+                "---\n\n"
+                "<!-- VN-ADAPTATION:START -->\n"
+                "## 🇻🇳 Góc thực hành cho lập trình viên Việt Nam\n\n"
+                "| Nền tảng gốc | Tương đương tại VN / Global |\n"
+                "|---|---|\n"
+                "| WeChat Pay | payOS / SePay (VietQR) |\n"
+                "<!-- VN-ADAPTATION:END -->\n"
+            )
+            p = self._setup_pair(root, "程序员的副业赚钱宝典", "vi/cam-nang-kiem-tien-lap-trinh-vien", "ch0001.md", src, good_dst)
+            res_good = validate_file(root, p)
+            self.assertTrue(res_good.ok, res_good.errors)
+            self.assertEqual(res_good.warnings, [])
+
+            bad_dst = good_dst.replace("WeChat Pay", "微信支付").replace("SePay (VietQR)", "[link gãy](missing.md)")
+            p.write_text(bad_dst, encoding="utf-8")
+            res_bad = validate_file(root, p)
+            self.assertFalse(res_bad.ok)
+            joined = "\n".join(res_bad.errors)
+            self.assertIn("微信支付", joined)
+            self.assertIn("missing.md", joined)
+
 
 if __name__ == "__main__":
     unittest.main()

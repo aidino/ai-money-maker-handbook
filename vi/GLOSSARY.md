@@ -79,8 +79,25 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 
 ---
 
+## 3. Bảng đối chiếu hệ sinh thái Trung Quốc → Công cụ tương đương cho Lập trình viên Việt Nam (đã kiểm chứng 2026)
+
+| Hạng mục / Nền tảng TQ | Lựa chọn cho thị trường Việt Nam | Lựa chọn cho thị trường Quốc tế (Global) | Lưu ý thực tế cho dev Việt |
+|---|---|---|---|
+| **Thanh toán tự động nội địa** (WeChat Pay / Alipay) | **payOS** (`payos.vn`), **SePay** (`sepay.vn`), **Casso** (`casso.vn`) qua VietQR + Webhook | **Polar.sh** (developer-first MoR), **Paddle** (B2B SaaS MoR) | `payOS` & `SePay` cho cá nhân đăng ký nhanh bằng CCCD, tiền về thẳng ngân hàng VN + bắn webhook tự động kích hoạt đơn. Với Global, **tránh bắt đầu mới trên Lemon Squeezy** (ngừng nhận đăng ký mới cuối 2026, đóng cửa 31/03/2027) |
+| **Nhận tiền ngoại tệ về VN** (Wise / Payoneer) | **Payoneer** (rút thẳng về Vietcombank, Techcombank, ACB…) | **Payoneer**, hoặc **Wise** (chỉ nếu đã có tài khoản cũ / có công ty nước ngoài như US LLC + Mercury) | Wise hiện hạn chế mở mới tài khoản nhận đa ngoại tệ cho cư dân tại VN; Payoneer là cầu nối mặc định ổn định nhất cho dev cá nhân ở VN |
+| **Bán sản phẩm số lẻ** (Xianyu / Taobao hàng số) | Landing page tự code / WordPress + **payOS / SePay**; kéo đơn từ Facebook Group, Zalo, Chợ Tốt | **Payhip** (5% phí, tự đóng watermark PDF), **Whop** (script/tool/cộng đồng), **Gumroad** (10% phí) | Với khách Việt, quét VietQR trên landing page có tỷ lệ chốt cao hơn hẳn Gumroad vì khách VN ít dùng thẻ Visa trên site lạ |
+| **Kênh sở hữu riêng & CSKH** (WeChat / WeCom / 朋友圈) | **Zalo cá nhân / nhóm Zalo**, **Facebook cá nhân & Facebook Group**, **Telegram**, **Email list (Resend/Brevo)** | **Discord**, **Telegram**, **Email newsletter (Substack/ConvertKit/Beehiiv)**, **X (Twitter)** | **Zalo OA Doanh nghiệp** đòi Giấy ĐKKD/Hộ kinh doanh để mở khóa gửi tin chăm sóc nâng cao; giai đoạn MVP 0–1 hãy dùng Zalo cá nhân/Facebook Group/Telegram cho nhanh |
+| **Ứng dụng nhẹ không cần tải app** (WeChat Mini Program) | **Web App (PWA)** chạy thẳng trên trình duyệt mobile, **Telegram Mini App / Bot**, hoặc **Zalo Mini App** (khi đã có pháp nhân/eKYC) | **Web App (Next.js/PWA)**, **Chrome Extension**, **Slack/Discord/Shopify App** | Zalo Mini App yêu cầu xác thực chủ sở hữu (eKYC cá nhân hoặc Zalo OA Doanh nghiệp + giấy phép ngành có điều kiện); nên kiểm chứng bằng Web App trước |
+| **Bảng tính đa chiều / MVP không code** (Feishu Bitable) | **Lark Base** (bản quốc tế của Feishu, chạy mượt ở VN, gói Free 20–50 user, 1.000 automation/tháng), **Google Sheets + Apps Script**, **NocoDB** (tự host Docker miễn phí) | **Airtable** (giới hạn 1.000 bản ghi gói Free), **Notion**, **Lark Base**, **NocoDB** | Dev Việt nên ưu tiên **Lark Base** (free hào phóng, mobile tốt) hoặc **NocoDB** tự host trên VPS để không lo phí theo đầu người bằng USD |
+| **Kênh nội dung & cộng đồng kéo traffic** (Zhihu / Xiaohongshu / Douyin / Bilibili / V2EX / Juejin / CSDN / Baidu Tieba) | **TikTok VN**, **Facebook Reels & Facebook Group ngành** (Shopee/TikTok Shop/Kế toán/BĐS/HR), **YouTube VN**, **Threads**, cộng đồng tech **Viblo / J2Team / Spiderum / Tinh Tế** | **Reddit**, **X (Twitter)**, **LinkedIn**, **YouTube**, **Product Hunt**, **Hacker News**, **Indie Hackers**, **Google SEO** | Đừng chỉ đăng trong group dev (nhóm hay tự làm & thích đồ miễn phí) — hãy vào group của người đang kinh doanh và có dòng tiền |
+| **Cloud / VPS giá rẻ** (Tencent Cloud Lighthouse) | **Vietnix**, **AZDIGI**, **TinoHost**, **Viettel IDC** (nếu cần IP/latency VN); **Vultr / DigitalOcean / Lightsail Singapore** | **Hetzner**, **Cloudflare Workers/Pages**, **Vercel**, **Railway**, **Fly.io**, **Supabase** | Với MVP 0–1, combo Cloudflare Pages/Workers + Supabase hoặc 1 VPS Singapore $5–$6/tháng (~130–155 nghìn VND) dư sức chạy hàng nghìn user |
+| **Pháp lý dữ liệu & thuế** (网信办 CAC / ICP / 二清) | **Luật Bảo vệ dữ liệu cá nhân (Luật 91/2025/QH15)** & **Nghị định 356/2025/NĐ-CP** (hiệu lực 01/01/2026); kê khai thuế TNCN/Hộ kinh doanh cho thu nhập số xuyên biên giới | **GDPR** (EU), **CCPA** (Mỹ), **ToS nền tảng**, thuế bán hàng do MoR (Polar/Paddle) thu & nộp hộ | Dữ liệu hiển thị công khai trên mạng xã hội dính thông tin định danh cá nhân (email, SĐT, tên, định danh) vẫn chịu sự điều chỉnh của Luật Bảo vệ dữ liệu cá nhân tại VN — tuyệt đối không cào và bán dữ liệu cá nhân |
+
+---
+
 ## Nhật ký thuật ngữ bổ sung
 
 - **2026-12-10 (Khởi tạo):** Tổng hợp 47 thuật ngữ và nền tảng có tần suất xuất hiện cao nhất trên toàn bộ 516 file nguồn.
 - **2026-12-10 (Batch 1 — ch0001–ch0003):** Bổ sung `内卷`, `睡后收入`, `朋友圈`, `V2EX`, `CSDN`.
 - **2026-12-10 (Batch 2 — ch0004–ch0006):** Bổ sung `裂变`, `种草`, `干货`, `拼多多`, `贴吧`, `网信办`.
+- **2026-12-10 (Cập nhật hệ sinh thái VN):** Bổ sung Mục 3 — Bảng đối chiếu hệ sinh thái Trung Quốc sang công cụ VN & Global đã kiểm chứng 2026 (`payOS`, `SePay`, `Casso`, `Polar.sh`, `Paddle`, `Payoneer`, `Payhip`, `Whop`, `Gumroad`, `Lark Base`, `NocoDB`, `Zalo OA/Mini App`, Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15).

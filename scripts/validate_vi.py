@@ -15,6 +15,8 @@ from scripts.catalog import BOOKS, SourceItem, discover_sources, normalize_relpa
 from scripts.progress import load_state
 
 STUB_MARKER = "<!-- AUTO-STUB -->"
+VN_ADAPT_START = "<!-- VN-ADAPTATION:START -->"
+VN_ADAPT_END = "<!-- VN-ADAPTATION:END -->"
 
 _HAN_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]+")
 _ORIGIN_NOTE_RE = re.compile(r"\([^()]*\bgốc:\s*[^()]+\)", re.IGNORECASE)
@@ -29,6 +31,10 @@ _SUBHEADING_RE = re.compile(r"^#{2,3}\s+", re.MULTILINE)
 _WAN_VI_RE = re.compile(r"0\.000|000|nghìn|triệu|tỷ|vạn", re.IGNORECASE)
 _AUTO_PROGRESS_BLOCK_RE = re.compile(
     r"<!-- AUTO-PROGRESS:START -->.*?<!-- AUTO-PROGRESS:END -->",
+    re.DOTALL,
+)
+_VN_ADAPT_BLOCK_RE = re.compile(
+    r"<!-- VN-ADAPTATION:START -->.*?<!-- VN-ADAPTATION:END -->",
     re.DOTALL,
 )
 
@@ -149,6 +155,11 @@ def validate_file(repo_root: Path, target_path: Path) -> ValidationResult:
     _check_han_leaks(dst_text, result.errors)
     _check_relative_links(target_file, dst_text, result.errors)
 
+    has_vn_start = VN_ADAPT_START in dst_text
+    has_vn_end = VN_ADAPT_END in dst_text
+    if has_vn_start != has_vn_end:
+        result.errors.append("Unmatched VN-ADAPTATION marker block (missing START or END)")
+
     if item is None or is_stub:
         return result
 
@@ -156,7 +167,9 @@ def validate_file(repo_root: Path, target_path: Path) -> ValidationResult:
         result.errors.append(f"Source file missing: {item.source_relpath}")
         return result
 
-    dst_for_parity = _AUTO_PROGRESS_BLOCK_RE.sub("", dst_text) if item.book == "root" else dst_text
+    dst_for_parity = _VN_ADAPT_BLOCK_RE.sub("", dst_text)
+    if item.book == "root":
+        dst_for_parity = _AUTO_PROGRESS_BLOCK_RE.sub("", dst_for_parity)
 
     src_tables = len(_TABLE_SEP_RE.findall(src_text))
     dst_tables = len(_TABLE_SEP_RE.findall(dst_for_parity))
