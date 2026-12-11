@@ -61,6 +61,10 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | 腰部市场 | phân khúc tầm trung thực tế | Không mơ top 1 triệu đô, tập trung sản phẩm đều đặn mang về vài trăm đến vài nghìn USD/tháng |
 | 手停口停 | ngừng làm là hết tiền | Chỉ tình trạng phụ thuộc hoàn toàn vào thu nhập đổi giờ công |
 | 一锤子买卖 | giao dịch một lần rồi thôi | Bán đứt 1 lần không có dòng tiền gia hạn hay mua lại |
+| 二道贩子 | tay buôn trung gian ăn chênh lệch | Mua đi bán lại đơn thuần không tạo thêm giá trị |
+| 皮套人 / 纸片人 | nhân vật ảo 2D (VTuber avatar) | Hình tượng nhân vật hoạt hình điều khiển qua Live2D/VTube Studio |
+| 弹幕 | bình luận chạy trực tiếp trên màn hình (danmaku) | Đặc trưng tương tác trực tiếp của Bilibili |
+| 摆渡人 | người dẫn đường / cầu nối | Người kết nối hai phía cung – cầu đang lệch pha nhau |
 
 ---
 
@@ -96,6 +100,10 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | 博客园 | Cnblogs | Cộng đồng viết blog kỹ thuật lâu đời của lập trình viên Trung Quốc |
 | 5118 / 百度指数 | 5118 / Baidu Index | Bộ công cụ phân tích từ khóa SEO và xu hướng tìm kiếm tại thị trường Trung Quốc |
 | Gitee | Gitee | Nền tảng lưu trữ mã nguồn Git phổ biến tại Trung Quốc (tương tự GitHub) |
+| 剪映 | Jianying (CapCut bản nội địa TQ) | Phần mềm dựng video của ByteDance; bản quốc tế/Việt Nam là **CapCut** |
+| BOSS直聘 / 前程无忧 | BOSS Zhipin / 51job | Các nền tảng tuyển dụng lớn tại Trung Quốc (tương tự TopCV / VietnamWorks) |
+| 广交会 / 华交会 | Hội chợ Canton Fair / Hội chợ Hoa Đông | Các hội chợ xuất nhập khẩu lớn nhất Trung Quốc |
+| 旺旺 (阿里旺旺) | AliWangWang | Công cụ nhắn tin trực tiếp giữa người mua và xưởng/shop trên 1688/Taobao/Alibaba |
 
 ---
 
@@ -120,6 +128,9 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | **Phát hành Mobile App & IAP** (App Store / 安卓市场) | Apple Developer ($99/năm, đăng ký **Small Business Program** giảm phí còn **15%** dưới $1M/năm); Google Play ($25/lần, tài khoản cá nhân mới **bắt buộc 12 tester trong 14 ngày**) | **RevenueCat** (quản lý IAP/subscription đa nền tảng, gói Free cho doanh thu nhỏ), Apple/Google trả tiền trực tiếp về ngân hàng VN | Không cần đăng ký nhiều chợ Android nội địa như ở TQ — chỉ cần tập trung **Google Play + App Store** |
 | **Bán mã nguồn, Template & Plugin** (CodeCanyon / GitHub Pro) | **Freemius** (WordPress plugin/theme, MoR, rút tiền về VN qua Payoneer/PayPal), **Polar.sh** (Next.js boilerplate/CLI/license key, **hỗ trợ rút tiền tại VN qua Stripe Connect Express**) | **CodeCanyon / ThemeForest** (sẵn traffic nhưng cắt phí cao), **Shopify App Store**, **Chrome Web Store** | Bán trực tiếp qua **Polar.sh / Freemius** giữ lại biên lợi nhuận cao hơn nhiều so với sàn Envato |
 | **Gia hạn thuê bao SaaS định kỳ** (Subscription Recurring) | **payOS / SePay** kết hợp **nhắc gia hạn chủ động** (Email/Zalo/Telegram + Grace Period) và đẩy mạnh **gói năm** vì **VietQR không hỗ trợ tự động trừ tiền (auto-debit)** | **Polar.sh** (hỗ trợ cả subscription & **usage-based/AI credits**), **Paddle** (hệ thống Dunning/Retain thu hồi thanh toán lỗi mạnh) | Chọn thị trường Global nếu mô hình phụ thuộc nặng vào auto-debit hàng tháng |
+| **LLM API Gateway & Proxy** (One-API / 中转站) | Triển khai **Self-hosted LiteLLM** trong VPC riêng gắn tài khoản chính chủ (**Azure OpenAI / AWS Bedrock / Vertex AI**) + Virtual Key theo phòng ban | **OpenRouter**, **Cloudflare AI Gateway**, **LiteLLM** | Dev VN không bị chặn IP — bán lại key OpenAI/Anthropic vi phạm ToS (dễ khóa tài khoản); chi phí API ngoại của DN VN cần hạch toán **thuế nhà thầu nước ngoài (FCWT)** |
+| **Giọng nói AI & Livestream bán hàng** (剪映 / B站无人直播) | Giọng Việt **Edge-TTS** (miễn phí), **Vbee**, **FPT.AI**; dựng/cắt clip **CapCut**, **OpusClip** | **ElevenLabs**, **OpusClip**, **OBS Studio**, **VTube Studio** | **Shopee Live & TikTok Live tại VN cấm gắt phát lặp video ghi sẵn / AI tĩnh không tương tác** (bị khóa live) + Luật AI (01/03/2026) đòi minh bạch nhãn AI |
+| **Xưởng xuất khẩu & Hội chợ B2B** (1688 / 广交会 / BOSS直聘) | Hội chợ **VIFA Expo** (đồ gỗ & mỹ nghệ), **Vietnam Expo**, **Alibaba.com VN**, **Amazon Global Selling VN**, săn tin tuyển trên **TopCV / VietnamWorks / LinkedIn VN** | **Alibaba.com (RFQ & Trade Assurance)**, **Amazon Business**, **Shopify B2B**, **Google/Meta Ads** | Các cụm xưởng mạnh tại VN: gỗ/nội thất (Bình Dương, Đồng Nai, Bình Định), thủ công mỹ nghệ (Hà Nội, Ninh Bình), dệt may, nông sản |
 
 ---
 
@@ -132,3 +143,4 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 - **2026-12-10 (Batch 3 — ch0007–ch0009):** Bổ sung `内推`, `带货/橱窗带货`, `金三银四`, `割韭菜`, `码市`, `豆瓣小组`, `面包多` và đối chiếu công cụ VN/Global (`Vietnix/123HOST/Nhân Hòa Affiliate`, `FPT.eContract/Viettel vContract`, `Teal`, `FlowCV`, `Reactive Resume`, `Cake.me`, `Vast.ai`, `RunPod`, `ComfyUI + Flux`, `TikTok Shop / Shopee Affiliate`, chuẩn gắn nhãn AI `C2PA`).
 - **2026-12-10 (Batch 4 — ch0010, ch0011, ch0014):** Bổ sung `白嫖党`, `私董会`, `互推`, `押金打卡`, `小鹅通`, `博客园`, `5118/百度指数` và đối chiếu nền tảng LMS/cộng đồng/offline VN (`Hoola`, `WordPress + Tutor LMS + Bunny.net Stream`, `Skool`, `Circle.so`, `Dreamplex/Toong`, bảo hiểm sự kiện ngắn ngày `Bảo Việt/PVI`).
 - **2026-12-11 (Batch 5 — ch0015–ch0017):** Bổ sung `马甲包`, `幸存者偏差`, `腰部市场`, `手停口停`, `一锤子买卖`, `Gitee` và đối chiếu thực tế cho dev VN (`Apple Small Business Program 15%`, `Google Play 12 testers / 14 days`, `RevenueCat`, `Freemius`, `Polar.sh Stripe Connect Express`, và hạn chế không auto-debit của `VietQR` cho SaaS thuê bao).
+- **2026-12-11 (Batch 6 — ch0018–ch0020):** Bổ sung `二道贩子`, `皮套人/纸片人`, `弹幕`, `摆渡人`, `剪映`, `BOSS直聘/前程无忧`, `广交会/华交会`, `旺旺` và đối chiếu thực tế cho dev VN (`LiteLLM`, `New-API`, `OpenRouter`, `Cloudflare AI Gateway`, `FCWT`, chính sách cấm livestream lặp 2026 của Shopee/TikTok Live & Luật AI 01/03/2026, `Vbee/FPT.AI/Edge-TTS`, `CapCut`, `VIFA Expo`, `Vietnam Expo`, `Amazon Global Selling VN`).
