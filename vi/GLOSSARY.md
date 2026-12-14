@@ -68,6 +68,13 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | 二房东 | mô hình thuê lại cho thuê (sublease) | Thuê dài hạn căn hộ/nhà rồi cải tạo trang trí cho thuê ngắn ngày làm homestay |
 | 老破小 | căn hộ/nhà cũ diện tích nhỏ ở khu trung tâm | Giá thuê rẻ do cũ kỹ nhưng vị trí đẹp, thích hợp cải tạo nhẹ |
 | 扣量 | ăn chặn đơn / cắt bớt lượt ghi nhận hoa hồng | Hành vi gian lận tracking của một số chương trình Affiliate nhỏ thiếu uy tín |
+| 独立站 | website bán hàng độc lập (DTC store) | Tự sở hữu website, tên miền và toàn bộ dữ liệu khách hàng thay vì phụ thuộc sàn TMĐT |
+| 杀熟 | bán cho vòng tròn quan hệ gần trước | Khai thác bạn bè/đồng nghiệp làm nhóm thử nghiệm đầu tiên (MVP) thay vì rao bán thô bạo |
+| 素人 / KOC 置换 | người dùng phổ thông / đổi sản phẩm lấy bài review (Barter Deal) | Tặng sản phẩm giá vốn thấp cho micro-KOC (1k–5k follow) để đổi bài đánh giá chân thật |
+| 包裹卡 | thiệp kẹp gói hàng (parcel insert card) | Tấm thiệp in QR chăm sóc sau bán/ưu đãi bỏ trong kiện hàng để kéo khách về kênh sở hữu riêng |
+| 弃单 / 弃单率 | bỏ quên giỏ hàng / tỷ lệ bỏ giỏ hàng (Abandonment Rate) | Khách thêm vào giỏ nhưng chưa thanh toán — xử lý bằng luồng email/tin nhắn nhắc tự động |
+| 异业合作 | hợp tác khác ngành / liên kết chéo | Kết hợp với cửa hàng/cộng đồng có cùng tệp khách nhưng không cạnh tranh trực tiếp |
+| 颗粒度 | độ chi tiết / độ mịn trong triển khai | Mức độ bóc tách cụ thể từng thao tác thực chiến thay vì giảng/làm chung chung |
 
 ---
 
@@ -111,6 +118,10 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | 美团 / 携程 | Meituan / Ctrip (Trip.com) | Hai nền tảng đặt phòng/dịch vụ du lịch (OTA) lớn nhất Trung Quốc |
 | 极客时间 / 掘金小册 | GeekTime / Juejin Booklets | Hai nền tảng bán chuyên mục/sách điện tử lập trình nổi tiếng tại Trung Quốc |
 | FlowUs / Wolai | FlowUs / Wolai | Các công cụ ghi chú & workspace thay thế Notion tại thị trường Trung Quốc |
+| 店匠 (Shoplazza) | Shoplazza | Nền tảng SaaS dựng website bán hàng độc lập (DTC) phổ biến của Trung Quốc (đối thủ Shopify) |
+| 转转 | Zhuanzhuan | Sàn mua bán đồ cũ lớn tại Trung Quốc (cùng phân khúc với Xianyu) |
+| 腾讯会议 | Tencent Meeting | Nền tảng họp trực tuyến phổ biến nhất tại Trung Quốc (tương đương Zoom/Google Meet) |
+| 计算机二级 | Chứng chỉ Tin học Quốc gia bậc 2 (NCRE TQ) | Kỳ thi tin học phổ biến của sinh viên TQ (tại VN tương đương **MOS / IC3**) |
 
 ---
 
@@ -141,6 +152,9 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | **Mạng lưới SaaS/AI Affiliate Global** | Rút USD qua **PayPal / Payoneer / Wire**, điền mẫu **W-8BEN** tránh khấu trừ 30% thuế Mỹ | **PartnerStack** (B2B/AI SaaS, nhiều gói 20%–40% recurring), **Impact.com**, **FirstPromoter** (AI SaaS indie) | Luôn ghi chú minh bạch link Affiliate (FTC disclosure) và viết bài hướng dẫn kỹ thuật/tích hợp thực chiến thay vì treo banner |
 | **Homestay thuê lại cho thuê** (二房东 / 美团 / 携程) | **Airbnb, Booking.com, Agoda, Traveloka, Go2Joy**; khóa thông minh **TTLock / Aqara**; khai báo lưu trú bắt buộc qua phần mềm **ASM / VNeID** (Bộ Công an) | **Airbnb**, **Booking.com**, **PriceLabs** (định giá động) | Kiểm tra kỹ Nội quy Ban quản trị chung cư (Luật Nhà ở sửa đổi cho thuê lưu trú chung cư có hiệu lực từ **01/07/2027**), tuân thủ PCCC và khai ASM trước 23:00 mỗi ngày |
 | **Trang danh bạ AI chuyên ngách** (AI 导航站 / OneNav) | **Astro / Next.js trên Cloudflare Pages** (0 đồng hosting, băng thông không giới hạn) + **Supabase** + thu phí đăng bài/ghim bằng **payOS/SePay** (VN) | **Astro + Cloudflare Pages + Polar.sh** bán gói **Fast-Track Submission ($29–$99)** & **Featured Slot ($49–$199/tháng)** + Affiliate **PartnerStack** | Kiếm tiền bằng phí duyệt nhanh & ghim nổi bật cho founder AI hiệu quả hơn hẳn chờ Google AdSense |
+| **Website bán hàng độc lập (DTC)** (Shopify / Shoplazza / 包裹卡) | **Haravan / Sapo** hoặc **WordPress + WooCommerce / Next.js + payOS/SePay** + API **GHN/GHTK/Viettel Post**; bán đầu tay qua **Chợ Tốt / Facebook Marketplace / Nhật Tảo** | **Shopify** (+ **PayPal**, **Payoneer Checkout**, **Airwallex / WorldFirst** vì **Shopify Payments chưa hỗ trợ VN**, chịu thêm 0,6%–2% phí phụ) + **Klaviyo / Omnisend** + POD (**Printful / BurgerPrints / Merchize**) | Web bán hàng có giỏ hàng tại VN bắt buộc thông báo trên `online.gov.vn` (Luật TMĐT 122/2025/QH15 & NĐ 248/2026/NĐ-CP hiệu lực **01/07/2026**); khác sàn TMĐT, web riêng thoải mái kẹp thiệp QR kéo về Zalo |
+| **Dịch vụ API & Chợ API** (阿里云市场 / RapidAPI / Serverless) | **Cloudflare Workers** (node HN/HCM, miễn phí 100k req/ngày), **AWS Lambda (Singapore)**, **Modal**; bán gói **Credit/Quota trả trước** qua **payOS/SePay**; bài SEO trên **Viblo / TopDev** | **Polar.sh** (Usage-based/Metered Billing) + **Unkey** + **Scalar/Mintlify**; **RapidAPI** (thu 25%, chỉ trả PayPal); **Apify Store** (Pay-Per-Event, chia 80% sau phí compute, rút từ $20); đóng gói **MCP Server / n8n node** | Bắt buộc bật **Cloudflare WAF + Rate Limit** chống *denial-of-wallet*; bán trực tiếp qua Polar.sh giữ biên lợi nhuận cao hơn hẳn RapidAPI |
+| **Lớp đào tạo kỹ năng offline địa phương** (共享会议室 / 计算机二级 / 社区团长) | Phòng họp theo giờ **CirCO** (200k–500k/giờ), **Toong** (250k–600k/giờ), **Dreamplex** (250k–700k/giờ); kéo khách qua **Group cư dân chung cư**, **tiệm photocopy cổng ĐH**, **Google Maps**, **TikTok/Reels gắn vị trí**; chủ đề **MOS/IC3, Excel/Power BI/Python/AI văn phòng** | **Zoom / Loom / OBS Studio** + **CapCut** + **Notion / Lark** (tái đóng gói bản ghi thành khóa video bán thụ động) | **Thông tư 29/2024/TT-BGDĐT** chỉ áp dụng giáo dục phổ thông/GDTX, **không áp dụng** dạy kỹ năng cho sinh viên/người đi làm; luôn thuê phòng thương mại (Luật Nhà ở cấm dạy tập trung trong căn hộ chung cư) |
 
 ---
 
@@ -155,3 +169,4 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 - **2026-12-11 (Batch 5 — ch0015–ch0017):** Bổ sung `马甲包`, `幸存者偏差`, `腰部市场`, `手停口停`, `一锤子买卖`, `Gitee` và đối chiếu thực tế cho dev VN (`Apple Small Business Program 15%`, `Google Play 12 testers / 14 days`, `RevenueCat`, `Freemius`, `Polar.sh Stripe Connect Express`, và hạn chế không auto-debit của `VietQR` cho SaaS thuê bao).
 - **2026-12-11 (Batch 6 — ch0018–ch0020):** Bổ sung `二道贩子`, `皮套人/纸片人`, `弹幕`, `摆渡人`, `剪映`, `BOSS直聘/前程无忧`, `广交会/华交会`, `旺旺` và đối chiếu thực tế cho dev VN (`LiteLLM`, `New-API`, `OpenRouter`, `Cloudflare AI Gateway`, `FCWT`, chính sách cấm livestream lặp 2026 của Shopee/TikTok Live & Luật AI 01/03/2026, `Vbee/FPT.AI/Edge-TTS`, `CapCut`, `VIFA Expo`, `Vietnam Expo`, `Amazon Global Selling VN`).
 - **2026-12-14 (Batch 7 — ch0021–ch0023):** Bổ sung `二房东`, `老破小`, `扣量`, `宝塔面板`, `美团/携程`, `极客时间/掘金小册`, `FlowUs/Wolai` và đối chiếu thực tế cho dev VN (`PartnerStack/Impact/FirstPromoter + W-8BEN`, quy định chung cư cho thuê ngắn ngày & Luật Nhà ở sửa đổi 01/07/2027, khai báo lưu trú `ASM/VNeID` + PCCC, `Airbnb/Booking/Agoda/Go2Joy`, stack `Astro + Cloudflare Pages` & mô hình bán slot `Fast-Track/Featured Listing` cho AI Directory).
+- **2026-12-14 (Batch 8 — ch0024–ch0026):** Bổ sung `独立站`, `杀熟`, `素人/KOC 置换`, `包裹卡`, `弃单/弃单率`, `异业合作`, `颗粒度`, `店匠 (Shoplazza)`, `转转`, `腾讯会议`, `计算机二级` và đối chiếu thực tế cho dev VN (`Shopify Vietnam` & `Payoneer Checkout/Airwallex/Haravan/Sapo`, Luật TMĐT `122/2025/QH15` & NĐ `248/2026/NĐ-CP` hiệu lực `01/07/2026` về `online.gov.vn`, `RapidAPI` 25%/PayPal vs `Apify Store` 80% Pay-Per-Event vs `Polar.sh` Metered Billing + `Unkey` + `MCP Server/n8n`, giá thuê phòng họp `CirCO/Toong/Dreamplex`, và phạm vi `Thông tư 29/2024/TT-BGDĐT` không áp dụng dạy kỹ năng cho người lớn/sinh viên).

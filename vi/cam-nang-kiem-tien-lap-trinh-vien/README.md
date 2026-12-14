@@ -1,7 +1,7 @@
 # Cẩm nang kiếm tiền phụ cho lập trình viên
 
 - **Tổng số chương nguồn:** 444
-- **Đã dịch:** 21 / 444 (✅ Đã duyệt: 18 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 423)
+- **Đã dịch:** 24 / 444 (✅ Đã duyệt: 21 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 420)
 - Quay về: [Mục lục tổng](../README.md)
 
 ## Mục lục các chương đã dịch
@@ -25,7 +25,10 @@
 - [Chương 0018: Kiếm tiền bằng cách xây dựng trạm trung gian API mô hình AI lớn](ch0018.md) — ✅ Đã duyệt
 - [Chương 0019: Kiếm tiền bằng nhân vật ảo livestream bán hàng 24/7 trên Bilibili](ch0019.md) — ✅ Đã duyệt
 - [Chương 0020: Kiếm tiền bằng cách lấp khoảng trống chuyển đổi số cho nhà máy truyền thống xuất khẩu](ch0020.md) — ✅ Đã duyệt
-- [Chương 0021: Kiếm tiền bằng tiếp thị liên kết dựa trên lợi thế kỹ thuật (Tech Affiliate Marketing)](ch0021.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0022: Kiếm tiền bằng vận hành tinh gọn mô hình Homestay thuê lại cho thuê](ch0022.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0023: Kiếm tiền bằng cách xây dựng trang danh bạ AI chuyên ngách (Vertical AI Directory)](ch0023.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0021: Kiếm tiền bằng tiếp thị liên kết dựa trên lợi thế kỹ thuật (Tech Affiliate Marketing)](ch0021.md) — ✅ Đã duyệt
+- [Chương 0022: Kiếm tiền bằng vận hành tinh gọn mô hình Homestay thuê lại cho thuê](ch0022.md) — ✅ Đã duyệt
+- [Chương 0023: Kiếm tiền bằng cách xây dựng trang danh bạ AI chuyên ngách (Vertical AI Directory)](ch0023.md) — ✅ Đã duyệt
+- [Chương 0024: Kiếm tiền từ vận hành tinh gọn website bán hàng độc lập (DTC)](ch0024.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0025: Kiếm tiền bằng việc phát triển dịch vụ API](ch0025.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0026: Kiếm tiền từ mở lớp đào tạo kỹ năng thực chiến offline tại địa phương](ch0026.md) — 🔍 Chờ đọc & góp ý
 <!-- AUTO-TOC:END -->
