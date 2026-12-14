@@ -1,7 +1,7 @@
 # Cẩm nang kiếm tiền phụ cho lập trình viên
 
 - **Tổng số chương nguồn:** 444
-- **Đã dịch:** 24 / 444 (✅ Đã duyệt: 21 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 420)
+- **Đã dịch:** 27 / 444 (✅ Đã duyệt: 24 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 417)
 - Quay về: [Mục lục tổng](../README.md)
 
 ## Mục lục các chương đã dịch
@@ -28,7 +28,10 @@
 - [Chương 0021: Kiếm tiền bằng tiếp thị liên kết dựa trên lợi thế kỹ thuật (Tech Affiliate Marketing)](ch0021.md) — ✅ Đã duyệt
 - [Chương 0022: Kiếm tiền bằng vận hành tinh gọn mô hình Homestay thuê lại cho thuê](ch0022.md) — ✅ Đã duyệt
 - [Chương 0023: Kiếm tiền bằng cách xây dựng trang danh bạ AI chuyên ngách (Vertical AI Directory)](ch0023.md) — ✅ Đã duyệt
-- [Chương 0024: Kiếm tiền từ vận hành tinh gọn website bán hàng độc lập (DTC)](ch0024.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0025: Kiếm tiền bằng việc phát triển dịch vụ API](ch0025.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0026: Kiếm tiền từ mở lớp đào tạo kỹ năng thực chiến offline tại địa phương](ch0026.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0024: Kiếm tiền từ vận hành tinh gọn website bán hàng độc lập (DTC)](ch0024.md) — ✅ Đã duyệt
+- [Chương 0025: Kiếm tiền bằng việc phát triển dịch vụ API](ch0025.md) — ✅ Đã duyệt
+- [Chương 0026: Kiếm tiền từ mở lớp đào tạo kỹ năng thực chiến offline tại địa phương](ch0026.md) — ✅ Đã duyệt
+- [Chương 0027: Kiếm tiền bằng việc mua bản quyền phát hành game ngách Nhật–Hàn và bản địa hóa tối đa](ch0027.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0028: Kiếm tiền từ mô hình vườn ươm MCN siêu nhỏ theo thị trường ngách](ch0028.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0029: Kiếm tiền từ livestream bán hàng](ch0029.md) — 🔍 Chờ đọc & góp ý
 <!-- AUTO-TOC:END -->
