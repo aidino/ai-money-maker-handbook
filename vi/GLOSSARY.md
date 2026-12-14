@@ -65,6 +65,9 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | 皮套人 / 纸片人 | nhân vật ảo 2D (VTuber avatar) | Hình tượng nhân vật hoạt hình điều khiển qua Live2D/VTube Studio |
 | 弹幕 | bình luận chạy trực tiếp trên màn hình (danmaku) | Đặc trưng tương tác trực tiếp của Bilibili |
 | 摆渡人 | người dẫn đường / cầu nối | Người kết nối hai phía cung – cầu đang lệch pha nhau |
+| 二房东 | mô hình thuê lại cho thuê (sublease) | Thuê dài hạn căn hộ/nhà rồi cải tạo trang trí cho thuê ngắn ngày làm homestay |
+| 老破小 | căn hộ/nhà cũ diện tích nhỏ ở khu trung tâm | Giá thuê rẻ do cũ kỹ nhưng vị trí đẹp, thích hợp cải tạo nhẹ |
+| 扣量 | ăn chặn đơn / cắt bớt lượt ghi nhận hoa hồng | Hành vi gian lận tracking của một số chương trình Affiliate nhỏ thiếu uy tín |
 
 ---
 
@@ -104,6 +107,10 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | BOSS直聘 / 前程无忧 | BOSS Zhipin / 51job | Các nền tảng tuyển dụng lớn tại Trung Quốc (tương tự TopCV / VietnamWorks) |
 | 广交会 / 华交会 | Hội chợ Canton Fair / Hội chợ Hoa Đông | Các hội chợ xuất nhập khẩu lớn nhất Trung Quốc |
 | 旺旺 (阿里旺旺) | AliWangWang | Công cụ nhắn tin trực tiếp giữa người mua và xưởng/shop trên 1688/Taobao/Alibaba |
+| 宝塔面板 | BT Panel (Baota) | Bảng điều khiển quản trị VPS phổ biến tại Trung Quốc (bản quốc tế là **aaPanel**) |
+| 美团 / 携程 | Meituan / Ctrip (Trip.com) | Hai nền tảng đặt phòng/dịch vụ du lịch (OTA) lớn nhất Trung Quốc |
+| 极客时间 / 掘金小册 | GeekTime / Juejin Booklets | Hai nền tảng bán chuyên mục/sách điện tử lập trình nổi tiếng tại Trung Quốc |
+| FlowUs / Wolai | FlowUs / Wolai | Các công cụ ghi chú & workspace thay thế Notion tại thị trường Trung Quốc |
 
 ---
 
@@ -131,6 +138,9 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 | **LLM API Gateway & Proxy** (One-API / 中转站) | Triển khai **Self-hosted LiteLLM** trong VPC riêng gắn tài khoản chính chủ (**Azure OpenAI / AWS Bedrock / Vertex AI**) + Virtual Key theo phòng ban | **OpenRouter**, **Cloudflare AI Gateway**, **LiteLLM** | Dev VN không bị chặn IP — bán lại key OpenAI/Anthropic vi phạm ToS (dễ khóa tài khoản); chi phí API ngoại của DN VN cần hạch toán **thuế nhà thầu nước ngoài (FCWT)** |
 | **Giọng nói AI & Livestream bán hàng** (剪映 / B站无人直播) | Giọng Việt **Edge-TTS** (miễn phí), **Vbee**, **FPT.AI**; dựng/cắt clip **CapCut**, **OpusClip** | **ElevenLabs**, **OpusClip**, **OBS Studio**, **VTube Studio** | **Shopee Live & TikTok Live tại VN cấm gắt phát lặp video ghi sẵn / AI tĩnh không tương tác** (bị khóa live) + Luật AI (01/03/2026) đòi minh bạch nhãn AI |
 | **Xưởng xuất khẩu & Hội chợ B2B** (1688 / 广交会 / BOSS直聘) | Hội chợ **VIFA Expo** (đồ gỗ & mỹ nghệ), **Vietnam Expo**, **Alibaba.com VN**, **Amazon Global Selling VN**, săn tin tuyển trên **TopCV / VietnamWorks / LinkedIn VN** | **Alibaba.com (RFQ & Trade Assurance)**, **Amazon Business**, **Shopify B2B**, **Google/Meta Ads** | Các cụm xưởng mạnh tại VN: gỗ/nội thất (Bình Dương, Đồng Nai, Bình Định), thủ công mỹ nghệ (Hà Nội, Ninh Bình), dệt may, nông sản |
+| **Mạng lưới SaaS/AI Affiliate Global** | Rút USD qua **PayPal / Payoneer / Wire**, điền mẫu **W-8BEN** tránh khấu trừ 30% thuế Mỹ | **PartnerStack** (B2B/AI SaaS, nhiều gói 20%–40% recurring), **Impact.com**, **FirstPromoter** (AI SaaS indie) | Luôn ghi chú minh bạch link Affiliate (FTC disclosure) và viết bài hướng dẫn kỹ thuật/tích hợp thực chiến thay vì treo banner |
+| **Homestay thuê lại cho thuê** (二房东 / 美团 / 携程) | **Airbnb, Booking.com, Agoda, Traveloka, Go2Joy**; khóa thông minh **TTLock / Aqara**; khai báo lưu trú bắt buộc qua phần mềm **ASM / VNeID** (Bộ Công an) | **Airbnb**, **Booking.com**, **PriceLabs** (định giá động) | Kiểm tra kỹ Nội quy Ban quản trị chung cư (Luật Nhà ở sửa đổi cho thuê lưu trú chung cư có hiệu lực từ **01/07/2027**), tuân thủ PCCC và khai ASM trước 23:00 mỗi ngày |
+| **Trang danh bạ AI chuyên ngách** (AI 导航站 / OneNav) | **Astro / Next.js trên Cloudflare Pages** (0 đồng hosting, băng thông không giới hạn) + **Supabase** + thu phí đăng bài/ghim bằng **payOS/SePay** (VN) | **Astro + Cloudflare Pages + Polar.sh** bán gói **Fast-Track Submission ($29–$99)** & **Featured Slot ($49–$199/tháng)** + Affiliate **PartnerStack** | Kiếm tiền bằng phí duyệt nhanh & ghim nổi bật cho founder AI hiệu quả hơn hẳn chờ Google AdSense |
 
 ---
 
@@ -144,3 +154,4 @@ Bảng này thống nhất cách dịch các thuật ngữ kinh doanh, tiếng l
 - **2026-12-10 (Batch 4 — ch0010, ch0011, ch0014):** Bổ sung `白嫖党`, `私董会`, `互推`, `押金打卡`, `小鹅通`, `博客园`, `5118/百度指数` và đối chiếu nền tảng LMS/cộng đồng/offline VN (`Hoola`, `WordPress + Tutor LMS + Bunny.net Stream`, `Skool`, `Circle.so`, `Dreamplex/Toong`, bảo hiểm sự kiện ngắn ngày `Bảo Việt/PVI`).
 - **2026-12-11 (Batch 5 — ch0015–ch0017):** Bổ sung `马甲包`, `幸存者偏差`, `腰部市场`, `手停口停`, `一锤子买卖`, `Gitee` và đối chiếu thực tế cho dev VN (`Apple Small Business Program 15%`, `Google Play 12 testers / 14 days`, `RevenueCat`, `Freemius`, `Polar.sh Stripe Connect Express`, và hạn chế không auto-debit của `VietQR` cho SaaS thuê bao).
 - **2026-12-11 (Batch 6 — ch0018–ch0020):** Bổ sung `二道贩子`, `皮套人/纸片人`, `弹幕`, `摆渡人`, `剪映`, `BOSS直聘/前程无忧`, `广交会/华交会`, `旺旺` và đối chiếu thực tế cho dev VN (`LiteLLM`, `New-API`, `OpenRouter`, `Cloudflare AI Gateway`, `FCWT`, chính sách cấm livestream lặp 2026 của Shopee/TikTok Live & Luật AI 01/03/2026, `Vbee/FPT.AI/Edge-TTS`, `CapCut`, `VIFA Expo`, `Vietnam Expo`, `Amazon Global Selling VN`).
+- **2026-12-14 (Batch 7 — ch0021–ch0023):** Bổ sung `二房东`, `老破小`, `扣量`, `宝塔面板`, `美团/携程`, `极客时间/掘金小册`, `FlowUs/Wolai` và đối chiếu thực tế cho dev VN (`PartnerStack/Impact/FirstPromoter + W-8BEN`, quy định chung cư cho thuê ngắn ngày & Luật Nhà ở sửa đổi 01/07/2027, khai báo lưu trú `ASM/VNeID` + PCCC, `Airbnb/Booking/Agoda/Go2Joy`, stack `Astro + Cloudflare Pages` & mô hình bán slot `Fast-Track/Featured Listing` cho AI Directory).
