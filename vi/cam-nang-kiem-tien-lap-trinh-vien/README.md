@@ -1,7 +1,7 @@
 # Cẩm nang kiếm tiền phụ cho lập trình viên
 
 - **Tổng số chương nguồn:** 444
-- **Đã dịch:** 39 / 444 (✅ Đã duyệt: 36 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 405)
+- **Đã dịch:** 42 / 444 (✅ Đã duyệt: 39 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 402)
 - Quay về: [Mục lục tổng](../README.md)
 
 ## Mục lục các chương đã dịch
@@ -43,7 +43,10 @@
 - [Chương 0036: Kiếm tiền bằng cách giải quyết bất cân xứng thông tin hôn nhân – hẹn hò & dịch vụ mai mối tinh gọn](ch0036.md) — ✅ Đã duyệt
 - [Chương 0037: Kiếm tiền nhờ dịch vụ tang lễ thú cưng](ch0037.md) — ✅ Đã duyệt
 - [Chương 0038: Kiếm tiền nhờ dịch vụ đồng hành & hướng dẫn du lịch bản địa](ch0038.md) — ✅ Đã duyệt
-- [Chương 0039: Kiếm tiền nhờ dịch vụ đồng hành đi khám bệnh tại bệnh viện](ch0039.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0040: Kiếm tiền nhờ dịch vụ đồng hành tìm việc & cố vấn phỏng vấn](ch0040.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0041: Kiếm tiền bằng dịch vụ nội dung B2B cho công ty khởi nghiệp](ch0041.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0039: Kiếm tiền nhờ dịch vụ đồng hành đi khám bệnh tại bệnh viện](ch0039.md) — ✅ Đã duyệt
+- [Chương 0040: Kiếm tiền nhờ dịch vụ đồng hành tìm việc & cố vấn phỏng vấn](ch0040.md) — ✅ Đã duyệt
+- [Chương 0041: Kiếm tiền bằng dịch vụ nội dung B2B cho công ty khởi nghiệp](ch0041.md) — ✅ Đã duyệt
+- [Chương 0042: Kiếm tiền bằng phân phối lưu lượng kênh tài chính](ch0042.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0043: Kiếm tiền nhờ dịch vụ làm website di động thuê ngoài](ch0043.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0045: Kiếm tiền bằng mô hình Thương mại điện tử không ôm hàng (Dropshipping)](ch0045.md) — 🔍 Chờ đọc & góp ý
 <!-- AUTO-TOC:END -->
