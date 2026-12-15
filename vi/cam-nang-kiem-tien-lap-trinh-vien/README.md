@@ -1,7 +1,7 @@
 # Cẩm nang kiếm tiền phụ cho lập trình viên
 
 - **Tổng số chương nguồn:** 444
-- **Đã dịch:** 33 / 444 (✅ Đã duyệt: 30 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 411)
+- **Đã dịch:** 36 / 444 (✅ Đã duyệt: 33 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 408)
 - Quay về: [Mục lục tổng](../README.md)
 
 ## Mục lục các chương đã dịch
@@ -37,7 +37,10 @@
 - [Chương 0030: Kiếm tiền bằng cách viết blog theo dõi biến động lãnh đạo cấp cao các tập đoàn lớn](ch0030.md) — ✅ Đã duyệt
 - [Chương 0031: Kiếm tiền bằng cách sản xuất phim ngắn AI từ văn bản sang ảnh chi phí thấp](ch0031.md) — ✅ Đã duyệt
 - [Chương 0032: Kiếm tiền bằng cách sản xuất phim ngắn AI từ văn bản sang video](ch0032.md) — ✅ Đã duyệt
-- [Chương 0033: Kiếm tiền nhờ Podcast tự động hóa bằng AI](ch0033.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0034: Kiếm tiền bằng việc phát triển SDK trung gian cho Mô hình Ngôn ngữ Lớn (LLM Middleware SDK)](ch0034.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0035: Kiếm tiền nhờ viết tiểu thuyết mạng có AI hỗ trợ](ch0035.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0033: Kiếm tiền nhờ Podcast tự động hóa bằng AI](ch0033.md) — ✅ Đã duyệt
+- [Chương 0034: Kiếm tiền bằng việc phát triển SDK trung gian cho Mô hình Ngôn ngữ Lớn (LLM Middleware SDK)](ch0034.md) — ✅ Đã duyệt
+- [Chương 0035: Kiếm tiền nhờ viết tiểu thuyết mạng có AI hỗ trợ](ch0035.md) — ✅ Đã duyệt
+- [Chương 0036: Kiếm tiền bằng cách giải quyết bất cân xứng thông tin hôn nhân – hẹn hò & dịch vụ mai mối tinh gọn](ch0036.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0037: Kiếm tiền nhờ dịch vụ tang lễ thú cưng](ch0037.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0038: Kiếm tiền nhờ dịch vụ đồng hành & hướng dẫn du lịch bản địa](ch0038.md) — 🔍 Chờ đọc & góp ý
 <!-- AUTO-TOC:END -->
