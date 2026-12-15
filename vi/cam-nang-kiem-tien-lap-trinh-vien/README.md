@@ -1,7 +1,7 @@
 # Cẩm nang kiếm tiền phụ cho lập trình viên
 
 - **Tổng số chương nguồn:** 444
-- **Đã dịch:** 48 / 444 (✅ Đã duyệt: 45 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 396)
+- **Đã dịch:** 51 / 444 (✅ Đã duyệt: 48 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 393)
 - Quay về: [Mục lục tổng](../README.md)
 
 ## Mục lục các chương đã dịch
@@ -52,7 +52,10 @@
 - [Chương 0046: Kiếm tiền bằng vận hành tinh gọn cửa hàng Art Toy & Hộp mù (Blind Box)](ch0046.md) — ✅ Đã duyệt
 - [Chương 0047: Kiếm tiền nhờ dịch vụ tài chính – chứng khoán: Thực chiến khởi động lạnh chi phí thấp & giữ chân dài hạn](ch0047.md) — ✅ Đã duyệt
 - [Chương 0048: Kiếm tiền bằng phát triển sản phẩm SaaS chuyên ngách (Vertical CRM)](ch0048.md) — ✅ Đã duyệt
-- [Chương 0049: Kiếm tiền bằng phát triển sản phẩm HR SaaS chuyên ngách](ch0049.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0050: Kiếm tiền bằng đi sâu phát triển ERP SaaS cho ngành dọc](ch0050.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0051: Kiếm tiền bằng phát triển bảng xếp hạng sản phẩm AI chuyên ngách](ch0051.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0049: Kiếm tiền bằng phát triển sản phẩm HR SaaS chuyên ngách](ch0049.md) — ✅ Đã duyệt
+- [Chương 0050: Kiếm tiền bằng đi sâu phát triển ERP SaaS cho ngành dọc](ch0050.md) — ✅ Đã duyệt
+- [Chương 0051: Kiếm tiền bằng phát triển bảng xếp hạng sản phẩm AI chuyên ngách](ch0051.md) — ✅ Đã duyệt
+- [Chương 0052: Kiếm tiền nhờ dịch vụ tổ chức hội nghị & sự kiện offline trọn gói](ch0052.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0053: Kiếm tiền bằng phát triển ứng dụng AI đồng hành cảm xúc chuyên ngách](ch0053.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0054: Kiếm tiền bằng đại lý hạ tầng Cloud & dịch vụ kỹ thuật giá trị gia tăng](ch0054.md) — 🔍 Chờ đọc & góp ý
 <!-- AUTO-TOC:END -->
