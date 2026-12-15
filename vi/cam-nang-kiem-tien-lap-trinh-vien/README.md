@@ -1,7 +1,7 @@
 # Cẩm nang kiếm tiền phụ cho lập trình viên
 
 - **Tổng số chương nguồn:** 444
-- **Đã dịch:** 42 / 444 (✅ Đã duyệt: 39 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 402)
+- **Đã dịch:** 45 / 444 (✅ Đã duyệt: 42 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 399)
 - Quay về: [Mục lục tổng](../README.md)
 
 ## Mục lục các chương đã dịch
@@ -46,7 +46,10 @@
 - [Chương 0039: Kiếm tiền nhờ dịch vụ đồng hành đi khám bệnh tại bệnh viện](ch0039.md) — ✅ Đã duyệt
 - [Chương 0040: Kiếm tiền nhờ dịch vụ đồng hành tìm việc & cố vấn phỏng vấn](ch0040.md) — ✅ Đã duyệt
 - [Chương 0041: Kiếm tiền bằng dịch vụ nội dung B2B cho công ty khởi nghiệp](ch0041.md) — ✅ Đã duyệt
-- [Chương 0042: Kiếm tiền bằng phân phối lưu lượng kênh tài chính](ch0042.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0043: Kiếm tiền nhờ dịch vụ làm website di động thuê ngoài](ch0043.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0045: Kiếm tiền bằng mô hình Thương mại điện tử không ôm hàng (Dropshipping)](ch0045.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0042: Kiếm tiền bằng phân phối lưu lượng kênh tài chính](ch0042.md) — ✅ Đã duyệt
+- [Chương 0043: Kiếm tiền nhờ dịch vụ làm website di động thuê ngoài](ch0043.md) — ✅ Đã duyệt
+- [Chương 0045: Kiếm tiền bằng mô hình Thương mại điện tử không ôm hàng (Dropshipping)](ch0045.md) — ✅ Đã duyệt
+- [Chương 0046: Kiếm tiền bằng vận hành tinh gọn cửa hàng Art Toy & Hộp mù (Blind Box)](ch0046.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0047: Kiếm tiền nhờ dịch vụ tài chính – chứng khoán: Thực chiến khởi động lạnh chi phí thấp & giữ chân dài hạn](ch0047.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0048: Kiếm tiền bằng phát triển sản phẩm SaaS chuyên ngách (Vertical CRM)](ch0048.md) — 🔍 Chờ đọc & góp ý
 <!-- AUTO-TOC:END -->
