@@ -1,7 +1,7 @@
 # Cẩm nang kiếm tiền phụ cho lập trình viên
 
 - **Tổng số chương nguồn:** 444
-- **Đã dịch:** 30 / 444 (✅ Đã duyệt: 27 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 414)
+- **Đã dịch:** 33 / 444 (✅ Đã duyệt: 30 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 411)
 - Quay về: [Mục lục tổng](../README.md)
 
 ## Mục lục các chương đã dịch
@@ -34,7 +34,10 @@
 - [Chương 0027: Kiếm tiền bằng việc mua bản quyền phát hành game ngách Nhật–Hàn và bản địa hóa tối đa](ch0027.md) — ✅ Đã duyệt
 - [Chương 0028: Kiếm tiền từ mô hình vườn ươm MCN siêu nhỏ theo thị trường ngách](ch0028.md) — ✅ Đã duyệt
 - [Chương 0029: Kiếm tiền từ livestream bán hàng](ch0029.md) — ✅ Đã duyệt
-- [Chương 0030: Kiếm tiền bằng cách viết blog theo dõi biến động lãnh đạo cấp cao các tập đoàn lớn](ch0030.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0031: Kiếm tiền bằng cách sản xuất phim ngắn AI từ văn bản sang ảnh chi phí thấp](ch0031.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0032: Kiếm tiền bằng cách sản xuất phim ngắn AI từ văn bản sang video](ch0032.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0030: Kiếm tiền bằng cách viết blog theo dõi biến động lãnh đạo cấp cao các tập đoàn lớn](ch0030.md) — ✅ Đã duyệt
+- [Chương 0031: Kiếm tiền bằng cách sản xuất phim ngắn AI từ văn bản sang ảnh chi phí thấp](ch0031.md) — ✅ Đã duyệt
+- [Chương 0032: Kiếm tiền bằng cách sản xuất phim ngắn AI từ văn bản sang video](ch0032.md) — ✅ Đã duyệt
+- [Chương 0033: Kiếm tiền nhờ Podcast tự động hóa bằng AI](ch0033.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0034: Kiếm tiền bằng việc phát triển SDK trung gian cho Mô hình Ngôn ngữ Lớn (LLM Middleware SDK)](ch0034.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0035: Kiếm tiền nhờ viết tiểu thuyết mạng có AI hỗ trợ](ch0035.md) — 🔍 Chờ đọc & góp ý
 <!-- AUTO-TOC:END -->
