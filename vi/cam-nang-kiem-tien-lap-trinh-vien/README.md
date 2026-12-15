@@ -1,7 +1,7 @@
 # Cẩm nang kiếm tiền phụ cho lập trình viên
 
 - **Tổng số chương nguồn:** 444
-- **Đã dịch:** 51 / 444 (✅ Đã duyệt: 48 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 393)
+- **Đã dịch:** 54 / 444 (✅ Đã duyệt: 51 | 🔍 Chờ đọc & góp ý: 3 | ⚠️ Cần cập nhật: 0 | Còn lại: 390)
 - Quay về: [Mục lục tổng](../README.md)
 
 ## Mục lục các chương đã dịch
@@ -55,7 +55,10 @@
 - [Chương 0049: Kiếm tiền bằng phát triển sản phẩm HR SaaS chuyên ngách](ch0049.md) — ✅ Đã duyệt
 - [Chương 0050: Kiếm tiền bằng đi sâu phát triển ERP SaaS cho ngành dọc](ch0050.md) — ✅ Đã duyệt
 - [Chương 0051: Kiếm tiền bằng phát triển bảng xếp hạng sản phẩm AI chuyên ngách](ch0051.md) — ✅ Đã duyệt
-- [Chương 0052: Kiếm tiền nhờ dịch vụ tổ chức hội nghị & sự kiện offline trọn gói](ch0052.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0053: Kiếm tiền bằng phát triển ứng dụng AI đồng hành cảm xúc chuyên ngách](ch0053.md) — 🔍 Chờ đọc & góp ý
-- [Chương 0054: Kiếm tiền bằng đại lý hạ tầng Cloud & dịch vụ kỹ thuật giá trị gia tăng](ch0054.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0052: Kiếm tiền nhờ dịch vụ tổ chức hội nghị & sự kiện offline trọn gói](ch0052.md) — ✅ Đã duyệt
+- [Chương 0053: Kiếm tiền bằng phát triển ứng dụng AI đồng hành cảm xúc chuyên ngách](ch0053.md) — ✅ Đã duyệt
+- [Chương 0054: Kiếm tiền bằng đại lý hạ tầng Cloud & dịch vụ kỹ thuật giá trị gia tăng](ch0054.md) — ✅ Đã duyệt
+- [Chương 0055: Kiếm tiền bằng dịch vụ dựng website bán hàng độc lập (DTC) cho thương nhân vừa và nhỏ](ch0055.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0056: Kiếm tiền nhờ dịch vụ tham vấn & trị liệu tâm lý](ch0056.md) — 🔍 Chờ đọc & góp ý
+- [Chương 0057: Kiếm tiền bằng xây dựng cộng đồng & dịch vụ chuyên biệt cho nhóm ngách LGBTQ+](ch0057.md) — 🔍 Chờ đọc & góp ý
 <!-- AUTO-TOC:END -->
